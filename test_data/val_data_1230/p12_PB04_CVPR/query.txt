@@ -1,0 +1,149 @@
+﻿You are to generate a complete, conference-quality academic slide deck suitable for an oral presentation at a top-tier AI conference (e.g., NeurIPS / ICML / ICLR / AAAI), based strictly on the paper. The slides must be accurate, well-structured, and **faithful to the original paper**, with no fabricated content.
+
+---
+
+# **Strict Constraints for the Slides**
+
+Below are the **hard constraints** you MUST satisfy. Slides violating these constraints are considered **incorrect**.
+
+## 1. Content Requirements
+
+The slide deck must have **16-20 slides**.
+
+The slide deck must include the following sections, in the order listed below (the number of slides in each section may be determined as appropriate).
+
+1. **Title Slide**
+    * Paper Title
+    * Author Team
+    * Affiliation
+    * Conference
+
+2. **Outline / Agenda**
+
+3. **Introduction / Background**
+    * Privacy Concerns: Large-scale face datasets pose significant privacy risks for individuals. Privacy risks stem not only from facial identity, but also from contextual cues such as background, clothing, or hairstyle.
+    * Anonymization Goal: Protect identity while preserving data utility for downstream tasks (e.g., training expression detectors).
+    * Current Landscape & Limitations:
+        * require the costly training of additional, purpose-trained neural networks
+        * fail to retain the facial attributes of the original images in the anonymized counterparts, the preservation of which is of paramount importance for their use in downstream tasks
+
+4. **Limitations of Existing Methods**
+    * High Computational Cost: Methods like DeepPrivacy or CIAGAN require training complex generative models from scratch.
+    * Attribute Distortion: Traditional blurring or pixelation destroys the spatial structure needed for ML training.
+    * Identity Leakage: Simple swaps or modifications often fail to sufficiently distance the new face from the original identity.
+    * Design Constraint: You MUST include a visual comparison (refer to Figure 1, you can directly use Figure 1) showing how simple anonymization destroys data utility versus the proposed method.
+
+5. **Overview of the Proposed Method**
+    * Core Idea: Anonymization through direct optimization of latent codes in a pre-trained StyleGAN2 space.
+    * Key Contribution 1: No Training Required. Operates on fixed, pre-trained GANs, making it plug-and-play for various face datasets.
+    * Key Contribution 2: Attribute Preservation. Explicitly constrains the optimization via feature-space losses to keep non-identity features constant.
+    * Key Contribution 3: High Visual Fidelity. Leverages StyleGAN's power to produce photorealistic anonymized images.
+
+6. **Method - Initialization Strategy (Crucial Step)**
+    * Fake Dataset Generation: Creating a large pool of synthetic images ($\mathcal{X}_F$) using StyleGAN2.
+    * Semantic Pairing: Finding the nearest "fake" neighbor for each real image using FaRL feature space (kNN).
+    * Latent Code Splicing:
+        * Layers 0-2 (Geometric/Pose): Taken from the real image inversion.
+        * Layers 3-7 (Identity): Initialized from the fake neighbor and optimized.
+        * Layers 8-17 (Texture/Background): Taken from the real image inversion.
+    * Your slide deck MUST include a method diagram/step-by-step pipeline consistent with Figure 2 (real dataset, fake dataset generation, pairing, optimize middle layers)
+
+7. **Optimization & Loss Functions**
+    * Optimization Target: Only optimizing the middle layers (3-7) of the latent code.
+    * Identity Loss ($\mathcal{L}_{id}$): Uses ArcFace to ensure the new face is mathematically distant from the original (controlled by margin $m$).
+    * Attribute Preservation Loss ($\mathcal{L}_{att}$):
+        * Uses FaRL ViT-based image encoder.
+        * Matches patch-level features (14x14 flattened vectors) to ensure semantic attributes (expression, age) remain consistent.
+        * *Note: No explicit landmark loss is used; geometry is preserved via Layer 0-2 initialization.*
+
+8. **Dataset and Training Details**
+    * Source Datasets: Evaluated on CelebA-HQ and LFW (Labeled Faces in the Wild).
+    * Per-image latent code optimization (no network training), using Adam for a fixed number of optimization steps.
+    * Evaluation Setup: Measuring the trade-off between "Anonymization Success" and "Attribute Preservation."
+
+9. **Experimental Setup**
+    * Metrics for Anonymization: Identity proximity (ID-score) using state-of-the-art face recognizers.
+    * Metrics for Utility: Accuracy on downstream tasks like expression recognition or head pose estimation.
+    * Baselines: Comparison with CIAGAN, DeepPrivacy.
+
+10. **Experimental Results & Analysis**
+    * Privacy + Realism (CelebA-HQ / LFW):
+        * Strong image realism with **100% face detection**; on CelebA-HQ the full method reports **FID ≈ 29.9** while remaining fully detectable. 
+        * **Low re-identification** rates, competitive with CIAGAN / DeepPrivacy, but with better practical usability due to consistently detectable faces. 
+        * Slides must reproduce and clearly present the results from Table 1 and Table 2 for only the CIAGAN, DeepPrivacy, and Ours rows (include all corresponding columns/metrics for these three methods).
+    * Utility (Attribute Preservation):
+        * On CelebA-HQ attribute transfer, preserved attributes well (acc. ≈ 0.8181) vs original (acc. ≈ 0.8539). Slides must fully reproduce and clearly present all results from the paper’s Table 3 (complete rows/columns and metrics). 
+        * On LFW (pseudo-label evaluation), achieves the **best downstream accuracy** among baselines. Slides must fully reproduce and clearly present all results from the paper’s Table 6 (complete rows/columns and metrics). 
+    * Controllable Trade-off (Ablation on margin *m*):
+        * Larger **m** → **better attribute accuracy** but **slightly higher re-ID**, confirming a tunable privacy–utility knob. Slides must fully reproduce and clearly present all results from the paper’s Table 4 (complete rows/columns and metrics). 
+
+11. **Visual Analysis & Qualitative Results**
+    * Style Consistency: Visual samples (refer to Figure 3, 4) showing a person's identity changing while their smile, glasses, and head tilt remain highly consistent.
+    * Diverse Cases: Handling of various ethnicities, ages, and challenging lighting conditions.
+    * Note: You are allowed to copy only the visual samples reported in Tables 3 and 4, and must not use any other results or generate additional results.
+
+12. **Key Takeaways & Limitations**
+    * Takeaways: Latent optimization is an effective, training-free way to anonymize datasets; attribute preservation is the key to maintaining data utility.
+    * Limitations: Optimization per image is slower than a feed-forward pass; quality is bounded by the expressiveness of the pretrained GAN and the fidelity of GAN inversion.
+
+13. **Conclusion**
+    * Summary: A latent-code-optimization anonymization framework that avoids training additional networks and improves attribute preservation while achieving competitive de-identification vs SOTA.
+
+---
+
+## 2. Content Constraints
+
+* **Faithfulness to background materials**: Use only the information in the paper. You must not fabricate additional experiments or modify or reinterpret the authors' claims.
+* **Accuracy:** All content must be factually accurate, especially quantitative content and facts.
+* **Brevity:** Use short, concise phrases, not long paragraphs. Focus on summarizing key facts and events without excessive detail. Bullet points may be used for clarity. If you use bullet points, each slide should have no more than 6 bullet points.
+* **Sufficient Depth**: Do not summarize the paper in an overly superficial or high-level manner. The slides should preserve essential technical details, key arguments, and substantive insights rather than only presenting vague conclusions.
+* **Logical Flow:** The slides should present a clear narrative, starting from early space exploration to recent developments. Ensure there is a clear progression of time and events.
+* **Relevance of Information**: You must not add unrelated content.
+* **Code & Markup Formatting**: Avoid raw LaTeX or Markdown code unless necessary.
+* **Citation & Referencing**: Accurately reference the paper's results, diagrams, and examples. 
+   * If a slide uses data from the paper, you must clearly indicate the source of the data on that slide (e.g., page xx, Figure xx, Table xx).
+   * All references (if any) must be placed in the bottom-left corner of the slide.
+
+## 3. Visual & Design
+
+* **Images:** Include relevant images. Images must be high quality, clearly labeled, and relevant to the content.
+* **Charts and Diagrams:** Use appropriate charts and diagrams where needed to visually present and clarify information, rather than relying only on text (and demos).
+  * If the slide includes charts or figures, ensure that all visual elements are clearly annotated (e.g., axes are labeled, units are specified, legends are included where needed, and data points are explained when necessary).
+  * Include **figures or diagrams descriptions** when appropriate, e.g., “The chart (from page 4 in the paper) shows proprietary models outperform open-weight ones.”
+* **Legibility:** Use legible fonts and avoid clutter. Text should be large enough to be easily read.
+* **Visual Balance:** Balance text and visuals so slides are easy to read when projected.
+* **Layout:** Maintain a clean, professional layout with appropriate fonts, colors, and formatting.
+* **Style Consistency**: The entire slide deck should follow a unified and coherent visual style.
+* **Information Load**: Slides should avoid excessive information per page to preserve readability.
+
+## 4. Text Quality
+
+* All generated text should be clear, with no missing or incorrect characters or words.
+* Spelling, grammar, and typography must be accurate and correct throughout the content.
+
+## 5. Technical Fidelity Requirements
+
+* **Quantitative Coverage**: Ensure that key data and experimental results (possibly presented in charts or tables in the paper) are included in the slide deck. In other words, the presentation should not only discuss the ideas of the paper but also present specific quantitative details (e.g., statistical data, experimental results, etc.).
+   * The slide deck must include at least 5 slides with quantitative details.
+
+* **Quantitative Detail Correctness**: Ensure quantitative details (task counts, benchmark size, etc.) are correct.
+
+* **Table & Chart Traceability and Annotation**: Ensure that any figures and tables in your slide deck are consistent with the paper. Specifically, for every figure and table in the slides:
+  * If it is directly copied from the paper, clearly indicate on the slide which figure or table it corresponds to in the paper (e.g., Figure 1 in the paper, Table 2 in the paper).
+  * If it is newly plotted based on data from the paper, clearly specify which section of the paper the data are taken from (e.g., Section 3.1). In addition, provide a clear explanation of the meaning of each legend item in the figure and each row and column in the table.
+  * For charts, every axis, unit, and label must be explicit
+
+* **Point-Level Accuracy for Plots**: If scatter plots, line charts or radar charts are used in the slide deck, ensure that every data point exactly matches the corresponding data point in the original figure from the paper. Note that the values must be **precisely** the same, not just the shape of the graph.
+
+* **Conceptual Illustration**: The slides may include data used only for conceptual illustration. However, if such data are included, you must clearly indicate on the corresponding slide which data are conceptual illustrations rather than experimental data reported in the paper.
+
+## 5. Presentation Tone and Audience
+
+* **Tone:** The tone should be informative, academic, and professional. It should avoid casual or informal conversational language, while remaining clear and suitable for oral presentation. The slide deck should maintain a consistent tone.
+* **Audience:** The presentation is intended for an academic audience with relevant background knowledge in the field. The content should be accessible to graduate-level students and researchers, assuming familiarity with standard concepts and terminology, while still providing sufficient context to understand the motivation, methodology, and key contributions.
+
+---
+
+# **Output Expected**
+
+A **complete slide deck** satisfying all constraints above.
