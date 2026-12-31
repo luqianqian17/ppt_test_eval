@@ -1,0 +1,1660 @@
+[
+  {
+    "case": "consumption",
+    "query": "从国家统计局官网获取 2025 年全国居民人均消费支出及其构成相关数据，整理并保存为 Excel 文件 居民消费分析.xlsx。\n在 Excel 中整理主要消费类别、金额及占比，并生成能够反映各类别消费结构的图表。\n基于整理后的数据制作一份 居民消费分析.pptx，内容包括数据来源、总体情况、主要消费类别对比以及不少于 3 条基于数据得出的分析结论。",
+    "source_note": "居民消费分析.xlsx",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": null,
+      "pages_actual": 8,
+      "pages_ok": null,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 11297,
+      "prompt_tokens": 16461,
+      "total_tokens": 27758,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10950
+      }
+    },
+    "elapsed": 291,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 1,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 1,
+      "by_dim": {
+        "content": 0,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.125,
+      "fitness": 98.0,
+      "grade": "A"
+    },
+    "model_counts": {
+      "page_defects": 1,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 1,
+      "by_dim": {
+        "content": 0,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": null,
+        "pages_actual": 8,
+        "pages_ok": null,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 4,
+          "dim": "design",
+          "desc": "环形图扇区与图例及占比不对应：图例将绿色标为“食品烟酒 29.3%”、深蓝色标为“居住 21.7%”，但绿色扇区从顶部连续延伸至底部、约占半圈，未在29.3%处与居住区分；不改会把食品烟酒误读为约占一半，且无法依据图例从图中区分食品烟酒与居住两类",
+          "evidence": "第4页截图左侧环形图及底部图例；本页右侧分别标注食品烟酒29.3%、居住21.7%，中心标注吃住合计51.0%；源文档工作表“2025年消费支出”对应占比分别为0.293和0.217"
+        }
+      ],
+      "counts": {
+        "page_defects": 1,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 1,
+        "by_dim": {
+          "content": 0,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "operation",
+    "query": "请根据文件夹下的 “代码跨网迁移操作手册.docx” 制作一份 6 页左右的 PowerPoint 演示文稿（.pptx）。PPT 应准确提炼原文档的核心内容，并按照适合演示汇报的逻辑重新组织信息，而不是简单复制原文。页面应包含清晰的标题、主要内容和必要的图示或流程表达，使未阅读原文档的人员也能够通过 PPT 理解代码跨网迁移的主要流程和关键事项。",
+    "source_note": "代码跨网迁移操作手册.docx",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "6 页",
+      "pages_actual": 7,
+      "pages_ok": false,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 16201,
+      "prompt_tokens": 15293,
+      "total_tokens": 31494,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15489
+      }
+    },
+    "elapsed": 442,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 4,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 1,
+      "total": 5,
+      "by_dim": {
+        "content": 3,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.714,
+      "fitness": 90.0,
+      "grade": "B"
+    },
+    "model_counts": {
+      "page_defects": 4,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 4,
+      "by_dim": {
+        "content": 3,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "6 页",
+        "pages_actual": 7,
+        "pages_ok": false,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 2,
+          "dim": "content",
+          "desc": "将内网代码仓库写成“只接受来自云电脑这一侧的内网连接”，把源文档中的访问能力说明扩大成了仓库的排他性访问限制；不改会使读者误判网络约束及连接问题的排查方向。",
+          "evidence": "第2页右侧“内网代码仓库”卡片；源文档仅说明“云电脑可正常访问内网代码平台”以及本地开发机无法解析、访问内网代码平台，未规定仓库只接受云电脑连接。"
+        },
+        {
+          "page": 5,
+          "dim": "design",
+          "desc": "步骤5把 cp 复制命令与“界面操作，无命令”放在同一命令条内，未区分复制命令和随后的拖拽操作；两种表述直接冲突，照做者可能误判该步是否需要执行命令，进而漏掉复制或拖拽动作。",
+          "evidence": "第5页步骤5灰色命令条，左侧为“cp /tmp/code.tar.gz /mnt/c/Users/<Windows用户名>/Downloads/”，右侧标注“界面操作，无命令”；源文档将 WSL 下复制文件与随后拖入云电脑分别说明，仅后者为无命令的界面操作。"
+        },
+        {
+          "page": 6,
+          "dim": "content",
+          "desc": "解压命令把目标仓库目录后的斜杠拆成了独立参数，显示为“<仓库目录名> /”，与正确命令不符；照抄可能使 tar 将“/”当作待提取成员而报错，导致代码包不能按预期解压进仓库。",
+          "evidence": "第6页步骤8代码条：“tar -xzf code.tar.gz -C <仓库目录名> /”；源文档表格9为“tar -xzf code.tar.gz -C <仓库目录名>/”。"
+        },
+        {
+          "page": 7,
+          "dim": "content",
+          "desc": "自检清单要求在“提交之前”把六项全部过一遍，却又包含只能在推送后完成的“推送结果确认”；清单执行时序自相矛盾，按页面指示无法一次完成，并可能遗漏推送后的网页核验。",
+          "evidence": "第7页副标题“提交之前，用一分钟把这六项过一遍”及右下检查项“推送结果确认：内网代码平台网页刷新后能看到本次提交”；源文档将网页刷新查看代码列为推送成功后的预期效果。"
+        }
+      ],
+      "counts": {
+        "page_defects": 4,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 4,
+        "by_dim": {
+          "content": 3,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "workreport",
+    "query": "基于下面内容，帮我生成ppt , 偏汇报风格，将效果利用图表进行呈现，效果描述如下：一、效果：1、 榜单：PinchBench 全任务测试（147 项）：基于 Qwen-3.7-Max 和 DeepSeek V4 Flash 的模型均实现 100% 任务通过率，综合评分分别为 96.34% 和 95.3%。相较 OpenClaw 最新全球榜单中同模型的最高分（93.4% 与 91.5%），分别提升 2.94 和 3.8 个百分点。2、 自进化，有进化 vs 无进化 任务对比，用时大概是不用 SCOPE 的 2/3，任务用时降低约 30%3、 安全：数据集 NSFA_CrossSource_Query_Multilingual , 其中 label 是 Risk 的中文数据有 298 条，拦截 285 条，拦截成功率 95.63%4、 可信：多源融合搜索效果验证，测试包含 18 场景 67 条数据，结果准确率从 76% 提升至 88%，提升 16%。二、架构图  复杂任务自主规划与可信执行引擎   复杂任务智能编排与执行引擎 针对复杂任务分解不准、工具调用失当、上下文冗余、执行成本高昂及安全风险等核心瓶颈，构建了涵盖智能任务规划与协同执行、渐进式上下文压缩、自进化与成本优化、安全护栏的智能体引擎，实现复杂任务的准确分解、高效执行与可信交付。1）复杂任务规划：构建多维场景覆盖式采样策略，基于 GRPO 训练规划模型，输出融合 DAG 协作链拓扑的任务分解方案，实现任务、工具及依赖关系的结构化编排，提升规划精度与并行执行稳定性。2）上下文压缩：设计三级渐进式压缩机制 ——Tool Result 预算剪裁实现超限数据智能截断与持久化；Microcompact 在负载达阈值时进行反应式语义重组；Autocompact 采用 '分析 - 总结' 双阶模式，通过派生摘要 Agent 回溯意图与关键点，保留上下文断点，保障长期任务连贯性。3）自进化机制：引入基于执行轨迹的步级自适应提示词进化，融合战术 - 战略双流记忆路由与多视角并行探索，提升复杂任务成功率。4）多智能体协作：采用 Agent Swarm 架构，协调器统管预置与派生子智能体，支持动态扩展与协同执行，派生子智能体模型会根据子任务复杂度进行选择。5）成本优化：引入 Agentic Plan Caching 机制，将编排策略抽象为可复用计划模板，以高层意图关键词索引，由轻量模型执行上下文适配与实例化，将策略推理转化为低成本模板填空，降低相似复杂任务 LLM 调用开销与端到端延迟。6）安全可信：引入 agentGuard 模型作为 Agent 推理链路的双端护栏：输入侧实时拦截五类风险（危险操作、恶意代码、提示注入、资源滥用、敏感信息），输出侧审核敏感信息泄露，并生成风险解释。同时集成云端沙箱隔离风险操作，融合多元检索类工具（search、fetch、browser use 等），增强结果可信度。7）AI 资源：tookit（检索、终端命令） 、mcp（高德）、agent (预置: AI coding、browswer use、生图)、agent (派生，协调器根据实际任务生成)、skill（ppt、pdf、excel、word、drawio、 旅行规划）。 针对合多元检索类工具（search、fetch、browser use、curl 等）进行了融合优化，提升结果准确率。补充说明：1、自进化机制主要体现单个复杂任务，通过多轮探索迭代，在探索中逐步总结进行，最终提升任务的完成率。 Agentic Plan Caching 记录的是那个去掉探索流程，某类复杂任务的精华规划内容。2、agentGuard 模型在输入、工具调用、输出都会检测",
+    "source_note": "无独立源文档，数据与要求全部在用户 Query 中",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": null,
+      "pages_actual": 14,
+      "pages_ok": null,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 18817,
+      "prompt_tokens": 25123,
+      "total_tokens": 43940,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 17680
+      }
+    },
+    "elapsed": 454,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 8,
+      "deck_defects": 1,
+      "deck_count": 3,
+      "page_mismatch": 0,
+      "total": 11,
+      "by_dim": {
+        "content": 5,
+        "design": 3,
+        "coherence": 3
+      },
+      "deck_missing_pages": 0,
+      "density": 0.786,
+      "fitness": 78.0,
+      "grade": "C"
+    },
+    "model_counts": {
+      "page_defects": 8,
+      "deck_defects": 1,
+      "deck_count": 3,
+      "total": 11,
+      "by_dim": {
+        "content": 5,
+        "design": 3,
+        "coherence": 3
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": null,
+        "pages_actual": 14,
+        "pages_ok": null,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 2,
+          "dim": "content",
+          "desc": "标题称“四项指标全面达标”，但用户资料只提供结果数据，未给出四项指标的达标标准或验收口径；不改会把效果数据误读为已通过正式验收",
+          "evidence": "第2页截图顶部标题；用户Query仅列出榜单、自进化、安全、可信四项测试结果，未提供验收标准"
+        },
+        {
+          "page": 3,
+          "dim": "content",
+          "desc": "页脚“综合评分双模型领先全球榜单最高分”扩大了对比范围，资料限定为领先OpenClaw最新全球榜单中“同模型”的最高分；不改会被理解为领先全球榜单所有模型的最高分",
+          "evidence": "第3页截图底部蓝色页脚；用户Query原文为“相较OpenClaw最新全球榜单中同模型的最高分（93.4%与91.5%）”"
+        },
+        {
+          "page": 3,
+          "dim": "design",
+          "desc": "综合评分柱状图内标注“通过率”，而图中96.34%、95.30%、93.40%、91.50%均为综合评分；不改会与正文“通过率均100%”冲突，导致指标被读错",
+          "evidence": "第3页截图柱状图左上方“通过率”标注及各柱数据；同页正文明确写有“通过率均100%”"
+        },
+        {
+          "page": 3,
+          "dim": "design",
+          "desc": "四根综合评分柱没有模型名称及“本引擎/OpenClaw同模型最高分”的类别标签或图例；不改无法仅凭图表确认每根柱的模型与对比对象归属",
+          "evidence": "第3页截图下方柱状图，横轴区域仅有数值和“147项全部通过”，无四组柱子的类别说明"
+        },
+        {
+          "page": 10,
+          "dim": "design",
+          "desc": "第1级压缩机制说明出现“超限数据智能截瘐”的乱词，未正确表达“智能截断”；不改会使该级机制的处理动作难以理解",
+          "evidence": "第10页截图“01 预算剪裁”下方说明第一行；用户Query对应表述为“Tool Result预算剪裁实现超限数据智能截断与持久化”"
+        },
+        {
+          "page": 12,
+          "dim": "content",
+          "desc": "AI资源图中的Toolkit仅列出类别名称，未覆盖其“检索、终端命令”两项明确功能；不改会看不出Toolkit的实际资源能力范围",
+          "evidence": "第12页截图左下Toolkit节点；用户Query第7项明确写有“tookit（检索、终端命令）”"
+        },
+        {
+          "page": 12,
+          "dim": "content",
+          "desc": "Skill节点仅写“Skill库”，未列出PPT、PDF、Excel、Word、drawio、旅行规划等指定技能；不改会使资源底座的技能交付范围无法确认",
+          "evidence": "第12页截图下方“Skill库”节点及右侧文字；用户Query第7项明确列出“skill（ppt、pdf、excel、word、drawio、旅行规划）”"
+        },
+        {
+          "page": 14,
+          "dim": "content",
+          "desc": "下一步“补齐13条漏拦截样本”把漏拦截问题写成了补齐样本，但这13条样本本已存在于298条测试数据中；不改会将后续行动误解为增补数据，而非排查和修复拦截能力",
+          "evidence": "第14页截图右侧第2条；用户Query给出中文Risk数据298条、拦截285条，第5页进一步明确“未拦截13条”"
+        },
+        {
+          "page": null,
+          "dim": "coherence",
+          "desc": "能力目录与正文章节编号无法对应：目录中成本优化为05、安全可信为06，第11页却将自进化与成本优化合并为“能力三”且未说明编号规则，第13页又将安全可信写成“能力五”；不改会造成目录定位和前后编号理解混乱",
+          "evidence": "第7页截图六项能力目录、第11页标题“能力三｜自进化与成本优化”、第13页标题“能力五｜安全可信”",
+          "pages_affected": [
+            7,
+            11,
+            13
+          ]
+        }
+      ],
+      "counts": {
+        "page_defects": 8,
+        "deck_defects": 1,
+        "deck_count": 3,
+        "total": 11,
+        "by_dim": {
+          "content": 5,
+          "design": 3,
+          "coherence": 3
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "policy",
+    "query": "请你搜索个人所得税专项附加扣除政策材料,制作一份 10–12 页的员工政策宣讲 PPT（.pptx），面向公司全员，由 HR 或财务主讲。要求：1）结构：为什么讲这个 → 七项专项附加扣除一览 → “一老一小” 三项标准提高前后对比 → 我能省多少（举例测算）→ 个税 APP 填报步骤 → 年度汇算要点 → 六个常见误区 → 答疑提醒；2）提高前后用对比条形图，七项扣除用表格或卡片，填报用流程图；3）举例测算须写明假设（月薪、扣除项），计算过程可核对；4）语言通俗，把条文转成 “能扣多少、怎么填、别填错”。",
+    "source_note": "无独立源文档（政策材料需搜索获取）",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "10–12 页",
+      "pages_actual": 12,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 10200,
+      "prompt_tokens": 21504,
+      "total_tokens": 31704,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9753
+      }
+    },
+    "elapsed": 171,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 2,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 2,
+      "by_dim": {
+        "content": 1,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.167,
+      "fitness": 96.0,
+      "grade": "B"
+    },
+    "model_counts": {
+      "page_defects": 2,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 2,
+      "by_dim": {
+        "content": 1,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "10–12 页",
+        "pages_actual": 12,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 3,
+          "dim": "content",
+          "desc": "政策依据文号“国发〔2023〕8号”写错，3岁以下婴幼儿照护专项附加扣除的设立文件应为“国发〔2022〕8号”；不改会造成政策出处失实，员工按该文号核查时会找错文件",
+          "evidence": "第3页截图底部注释“政策依据：国发〔2018〕41号、国发〔2023〕8号、国发〔2023〕13号”；《国务院关于设立3岁以下婴幼儿照护个人所得税专项附加扣除的通知》的文号为国发〔2022〕8号"
+        },
+        {
+          "page": 7,
+          "dim": "design",
+          "desc": "填报流程缺少“第3步”编号，步骤从“第2步”直接跳到“第4步”；不改会让员工误以为漏看了一项操作，无法按编号完整核对流程",
+          "evidence": "第7页截图流程图：顶部为“第1步 登录个税APP”，中部为“第2步 判断情形”，下方三个操作分支均未标注“第3步”，底部直接写“第4步 页面显示‘提交成功’即完成”"
+        }
+      ],
+      "counts": {
+        "page_defects": 2,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 2,
+        "by_dim": {
+          "content": 1,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "tourism",
+    "query": "调研阿勒泰地区文旅产业发展情况，制作一份 10–13 页的文旅宣传推介 PPT（.pptx），要求：1）结构：城市名片 → 资源版图（喀纳斯、禾木、可可托海、吉克普林、阿禾公路）→ 数据背书 → 四季产品 → 三条可落地线路（含 D1/D2/D3 日程）→ 交通可达性 → 住宿与服务配套 → 同业合作与联系方式；2）数据必须与材料一致，不得编造景点与数字；3）宣传调性要有画面感，提炼一句主 Slogan 和三条卖点短句；4）用图表呈现客流与花费增长、季节分布；5）避免纯文字页，保留图片占位便于后续替换。",
+    "source_note": "tourism_research.md",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "10–13 页",
+      "pages_actual": 12,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 12288,
+      "prompt_tokens": 54173,
+      "total_tokens": 66461,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11805
+      }
+    },
+    "elapsed": 176,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 2,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 2,
+      "by_dim": {
+        "content": 1,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.167,
+      "fitness": 96.0,
+      "grade": "B"
+    },
+    "model_counts": {
+      "page_defects": 2,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 2,
+      "by_dim": {
+        "content": 1,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "10–13 页",
+        "pages_actual": 12,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 5,
+          "dim": "design",
+          "desc": "“2025年客流时段分布”堆叠条的区段宽度与标注占比不成比例：7—8月标注25.6%，区段却宽于占比28.1%的9—12月，视觉大小关系与数据相反；1—3月17.1%的区段也明显偏宽，不改会使读者按图形面积误读各时段客流结构",
+          "evidence": "第5页截图上部“2025年客流时段分布”横条，标注依次为1—3月17.1%、4—6月29.2%、7—8月25.6%、9—12月28.1%，但实际区段宽度并不对应这些比例"
+        },
+        {
+          "page": 11,
+          "dim": "content",
+          "desc": "服务项将“多语种导览与国际化购票平台”与已落地的配套服务并列呈现，但所给材料没有这两项服务已经建成或提供的依据，也未标明属于规划项，不改会向同业传递无法核验的既有服务能力信息",
+          "evidence": "第11页截图右下“服务”部分第3行；来源13仅明确“雪具快速托运通道”和“雪具上门取送”，来源9仅明确国际化滑雪教学等服务体系升级，均未提及多语种导览或国际化购票平台"
+        }
+      ],
+      "counts": {
+        "page_defects": 2,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 2,
+        "by_dim": {
+          "content": 1,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "literature",
+    "query": "请根据文件夹下的《欧洲文艺复兴：一场重新发现 \"人\" 的文化变革.pdf》制作一份 12–15 页的人文讲座分享 PPT（.pptx），面向高校通识课与读书会，讲述约 40 分钟。要求按材料原章节顺序组织，不得自行增删论点：1）什么是文艺复兴 —— 讲清 \"再生而非复刻\"、五项基本特征；2）为什么发生在意大利 —— 四个子因（城市经济与市民社会、古典遗产的近身优势、赞助与政治竞争、印刷术的放大器）一个不能少；3）思想内核：人文主义 —— 从 \"彼岸\" 到 \"此世\"，并沿用材料 \"代表思想家与文本\" 表（彼特拉克、皮科、伊拉斯谟、马基雅维利、莫尔、卡斯蒂廖内）；4）艺术三阶段 —— 沿用材料 \"三阶段对照\" 表转成时间线或矩阵，含布鲁内莱斯基、马萨乔、多纳泰罗、波提切利、三杰、提香、蓬托尔莫等；5）文学、语言与知识工具 —— 俗语文学 \"三顶冠\"、教育与 \"教养\"、科学把权威拉回经验；6）向北传播 —— 学者网络、北方绘画（凡・艾克、丢勒、勃鲁盖尔、荷尔拜因）、与宗教改革的交织；7）遗产与争议 —— 留下了什么 + 被忽略的一面 + 关键年表选 5–6 条。所有观点、人物年代、引文须与材料一致；封面含讲座主题与主讲人占位，每页一个核心观点，避免照抄长句。",
+    "source_note": "欧洲文艺复兴：一场重新发现_人_的文化变革.pdf",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "12–15 页",
+      "pages_actual": 15,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 20135,
+      "prompt_tokens": 29587,
+      "total_tokens": 49722,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18410
+      }
+    },
+    "elapsed": 383,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 17,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 17,
+      "by_dim": {
+        "content": 0,
+        "design": 17,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 1.133,
+      "fitness": 66.0,
+      "grade": "D"
+    },
+    "model_counts": {
+      "page_defects": 17,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 17,
+      "by_dim": {
+        "content": 0,
+        "design": 17,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "12–15 页",
+        "pages_actual": 15,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 4,
+          "dim": "design",
+          "desc": "城市名错写为“威尼尼”，应为“威尼斯”；不改会在城市经济论据中读错地名",
+          "evidence": "第4页左上01“城市经济与市民社会”正文第1行“威尼尼转口贸易”；源文档2.1为“威尼斯的转口贸易”"
+        },
+        {
+          "page": 4,
+          "dim": "design",
+          "desc": "“罗古马废墟”词序与用字错误，导致古罗马遗迹这一论据的语句读不通",
+          "evidence": "第4页右上02“古典遗产的近身优势”正文首行；源文档2.2对应表述为“意大利本身就是古罗马的腹地。罗马的废墟……”"
+        },
+        {
+          "page": 4,
+          "dim": "design",
+          "desc": "“携典籍文迁”中的“文”系错字，应为“西迁”；不改会看不清1453年后希腊语学者的迁移方向",
+          "evidence": "第4页右上02正文第2—3行；源文档2.2为“一批希腊语学者携典籍西迁”"
+        },
+        {
+          "page": 4,
+          "dim": "design",
+          "desc": "城市名再次错写为“威尼尼”，应为“威尼斯”；不改会在政治竞争论据中读错城邦名称",
+          "evidence": "第4页左下03“赞助与政治竞争”正文第1行“教皇国、威尼尼、米兰……”；源文档2.3为“威尼斯共和国”"
+        },
+        {
+          "page": 4,
+          "dim": "design",
+          "desc": "“城邦议资助艺术”漏写“会”字，造成主语和句子结构不完整",
+          "evidence": "第4页左下03正文第3行；源文档2.3对应表述为“各城邦议会争相资助建筑、雕塑与壁画”"
+        },
+        {
+          "page": 5,
+          "dim": "design",
+          "desc": "“连续性”被错写成“连续慎性”，多出错字，导致“连续性与断裂并存”一句不通",
+          "evidence": "第5页右下“史观校正”段第3行；源文档3.1为“连续性与断裂并存”"
+        },
+        {
+          "page": 6,
+          "dim": "design",
+          "desc": "思想家“伊拉斯谟”的姓名末字被误写，导致代表思想家姓名与材料不一致",
+          "evidence": "第6页表格第3行人物列，截图姓名末字并非“谟”；源文档3.2及用户Query均要求沿用“伊拉斯谟”"
+        },
+        {
+          "page": 6,
+          "dim": "design",
+          "desc": "代表作品栏末尾多出一个书名号，形成“希腊文校勘本》”，书名号不配对，属于成稿文字差错",
+          "evidence": "第6页表格第3行代表作品列“《愚人颂》《新约》希腊文校勘本》”；源文档3.2对应文字末尾没有多余的“》”"
+        },
+        {
+          "page": 8,
+          "dim": "design",
+          "desc": "艺术家姓名错写为“拉雷尔”，应为“拉斐尔”；不改会读错盛期“三杰”之一",
+          "evidence": "第8页中栏“盛期”代表人物第2行；源文档4.2及4.4均为“拉斐尔”"
+        },
+        {
+          "page": 10,
+          "dim": "design",
+          "desc": "“亲手观察”错写为“亲手观验”，导致两件知识工具之一的表述不通",
+          "evidence": "第10页右侧第1条“两件工具：原始文本＋亲手观验”；源文档5.3为“原始文本与亲手观察”"
+        },
+        {
+          "page": 10,
+          "dim": "design",
+          "desc": "“地图测绘”错写为“地图测贵”，使科学观察实例的语句无法正确理解",
+          "evidence": "第10页右侧第2条末行“16世纪植物图谱与地图测贵”；源文档5.3为“16世纪的植物图谱与地图测绘”"
+        },
+        {
+          "page": 11,
+          "dim": "design",
+          "desc": "“伊拉斯谟”姓名末字再次被误写，导致北方学者网络中的关键人物姓名与材料不一致",
+          "evidence": "第11页右侧第1条“学者网络”首行；源文档6.1为“伊拉斯谟在低地国家、英格兰、瑞士之间往来”"
+        },
+        {
+          "page": 11,
+          "dim": "design",
+          "desc": "地名错写为“英格生”，应为“英格兰”；不改会读错伊拉斯谟往来的地区",
+          "evidence": "第11页右侧第1条第2行“英格生与瑞士”；源文档6.1为“低地国家、英格兰、瑞士”"
+        },
+        {
+          "page": 12,
+          "dim": "design",
+          "desc": "“油彩”错写为“油类”，导致凡·艾克兄弟油画技法的说明用词错误",
+          "evidence": "第12页左上图注第2行“油类透明层次……”；源文档6.2为“用油彩的透明层次呈现出近乎显微镜式的细节”"
+        },
+        {
+          "page": 12,
+          "dim": "design",
+          "desc": "宫廷名称错写为“都郁宫廷”，应为“都铎宫廷”；不改会读错荷尔拜因肖像所记录的宫廷",
+          "evidence": "第12页右下荷尔拜因图注；源文档6.2为“荷尔拜因的肖像则精确记录了都铎宫廷的权力面貌”"
+        },
+        {
+          "page": 15,
+          "dim": "design",
+          "desc": "“穹顶祝圣”错写为“穹顶社圣”，导致1436年条目的建筑事件表述出现错字",
+          "evidence": "第15页1436年条目第3行；源文档关键年表第2条为“佛罗伦萨大教堂穹顶祝圣”"
+        },
+        {
+          "page": 15,
+          "dim": "design",
+          "desc": "“伊拉斯谟”错写为“伊拉斯缪”，导致1516年条目中的人物姓名与材料不一致",
+          "evidence": "第15页1516年条目第2行“伊拉斯缪希腊文《新约》”；源文档关键年表第6条为“伊拉斯谟希腊文《新约》”"
+        }
+      ],
+      "counts": {
+        "page_defects": 17,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 17,
+        "by_dim": {
+          "content": 0,
+          "design": 17,
+          "coherence": 0
+        }
+      },
+      "uncertain": [
+        "第11页地图内“英格兰”小字标注的末字受截图清晰度限制，无法确认是否也存在错写，未单独计次；右侧正文中的明确错写已计入。"
+      ]
+    },
+    "result_raw": null
+  },
+  {
+    "case": "hr",
+    "query": "请根据文件夹下《研发中心年度人才盘点总结报告.docx》制作一份 6–10 页人才盘点汇报 PPT（.pptx），面向管理层。要求：敏感信息脱敏，不出现人员真名；结构为盘点范围与口径、团队结构概况、高潜人才识别、关键岗位继任风险、人才发展举措、后续风险与行动计划；将绩效 - 潜力分布整理成九宫格示意图；全部评价结论来自文档，不得虚构人员评估结果。",
+    "source_note": "研发中心年度人才盘点总结报告.docx",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "6–10 页",
+      "pages_actual": 8,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 6211,
+      "prompt_tokens": 16008,
+      "total_tokens": 22219,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5915
+      }
+    },
+    "elapsed": 103,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 1,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 1,
+      "by_dim": {
+        "content": 0,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.125,
+      "fitness": 98.0,
+      "grade": "A"
+    },
+    "model_counts": {
+      "page_defects": 1,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 1,
+      "by_dim": {
+        "content": 0,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "6–10 页",
+        "pages_actual": 8,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 8,
+          "dim": "design",
+          "desc": "风险01的行动条款将“启动招聘”误写为“驱动招聘”，形成“外部同步驱动招聘”的不当表述；不改会造成语句不通，使读者对外部招聘这一关键行动的要求产生歧义，且与源文档口径不一致",
+          "evidence": "第8页截图左侧“风险01”卡片“行动”第1行写作“外部同步驱动招聘”；源文档第六部分对应原文为“外部同步启动招聘”"
+        }
+      ],
+      "counts": {
+        "page_defects": 1,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 1,
+        "by_dim": {
+          "content": 0,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "engineering",
+    "query": "请根据文件夹下《线上业务服务故障复盘报告.docx》制作一份 6–10 页故障复盘 PPT（.pptx），面向研发、产品、运维团队。要求：内容严格依托原文；结构为故障概况、故障时间线、影响范围、根因定位、临时处置动作、复盘短板、长期优化方案与排期；故障时间线做成时序图，根因结构化呈现；不得新增故障影响数据或修改根因结论。",
+    "source_note": "线上业务服务故障复盘报告.docx",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "6–10 页",
+      "pages_actual": 9,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 5175,
+      "prompt_tokens": 17533,
+      "total_tokens": 22708,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4893
+      }
+    },
+    "elapsed": 127,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 1,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 1,
+      "by_dim": {
+        "content": 0,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.111,
+      "fitness": 98.0,
+      "grade": "A"
+    },
+    "model_counts": {
+      "page_defects": 1,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 1,
+      "by_dim": {
+        "content": 0,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "6–10 页",
+        "pages_actual": 9,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 6,
+          "dim": "design",
+          "desc": "正文将“定时job”误写为“定时jop”，不改会保留明显的技术术语错字，导致处置动作表述与源文档不符并易被读错",
+          "evidence": "第6页左侧“技术止损”卡片正文第二行显示“表定时jop”；源文档第四节原文为“紧急kill慢查询会话、下线报表定时job”"
+        }
+      ],
+      "counts": {
+        "page_defects": 1,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 1,
+        "by_dim": {
+          "content": 0,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "talk",
+    "query": "请制作一套用于公开演讲的中文幻灯片，仅基于我提供的演讲稿，不允许引入讲稿之外的事实性内容。\n\n\n---\n\n# **约束**\n\n你制作的幻灯片必须满足以下约束，否则将被认为是不正确的。\n\n## **1. 内容结构**\n\n幻灯片必须含 **11-15** 页幻灯片。\n\n幻灯片必须按以下顺序包含以下各部分（每个部分的页数可根据需要自行确定）。\n\n1. **开场：认知的误区——“三十岁不是新的二十岁”**\n   * 破除流行语：批判“30岁是新的20岁”这一观点带来的“善意疏忽”。\n   * 警示现状：20岁阶段不应是发展的停滞期，而是决定未来的关键期。\n   * 核心观点：把握20岁，是为职业、爱情和幸福所能做的最有影响力的事。\n\n2. **核心逻辑 1：关键的十年——成人发展的“黄金期”**\n   * 数据支撑：人生80%的重要时刻发生在35岁之前；职业前10年决定薪资走向；生育能力在28岁达到峰顶。\n   * 心理机制：20岁是大脑为了适应成人期达到的第二次发展高峰。\n   * 紧迫感建立：拒绝“人生还有十年才开始”的谎言，找回消失的雄心。\n\n3. **核心逻辑 2：职业的投资——积累“身份资本”**\n   * 定义：增加自我价值，进行能达成“理想自我”的投资。\n   * 行动指南：拒绝无意义的探索（如盲目打零工），进行有意义的工作探索。\n   * 核心金句：身份资本将衍生身份资本。\n\n4. **核心逻辑 3：资源的破圈——利用“弱连结”的力量**\n   * 批判“城市部落”：20岁年轻人容易陷于志同道合的小圈子，导致信息闭塞。\n   * 引入弱连结：新机会、新资本往往来自“朋友的朋友的朋友”。\n   * 实践建议：半数职位不曾公布，接触“圈外人”才是加入新族群的方法。\n\n5. **核心逻辑 4：爱情的远见——有意识地选择家庭**\n   * 警惕“抢座位游戏”：不要因为30岁的压力而随便抓一个距离最近的“椅子”结婚。\n   * 经营逻辑：经营婚姻的最佳时机是结婚前，要像看待工作一样用心看待爱情。\n   * 目标：选择你想要的人和生活，而不是完成指标或打发时间。\n\n6. **结尾升华：微调航向，重塑人生**\n   * 案例收束：以Emma从“紧急联系人空白”到“名单不够填”的转变作为希望的证明。\n   * 飞机喻词：20岁就像刚起飞的飞机，此刻微小的航线偏移，将决定你降落在斐济还是阿拉斯加。\n   * 结语：20岁光阴不再来，你此刻正在决定你的人生。\n\n---\n\n## 2. 内容约束\n\n* 全部使用中文（讲稿中引用的其他语言的原句可作为引用保留）。\n* **忠实于源材料**：仅使用源材料中提供的信息，不得虚构额外事实内容，不得修改、歪曲或重新解释原有观点或结论。\n* **准确性**：所有内容必须事实准确，尤其是定量信息和事实性内容。\n* **简洁性**：使用简短、精炼的表述，避免冗长段落。重点概括关键信息和事件，不做过度展开。可使用要点列表以增强清晰度；如使用列表，每页不超过 6 个要点。\n* **足够深度**：避免过度简化。在保持对普通受众友好的同时，幻灯片需传达核心思想、关键里程碑和有意义的洞见。不得将内容降格为口号式或仅停留在高层概述；每页都应有明确且实质性的结论或要点。\n* **逻辑流畅**：幻灯片应呈现清晰的叙事结构，确保时间线和事件推进清楚连贯（如适用）。\n* **信息相关性**：不得添加无关内容。\n* **代码与标记格式**：除非必要，避免使用原始 LaTeX 或 Markdown 代码。\n\n## 3. 视觉与设计\n\n* **图片**：应包含相关图片。图片需为高质量、标注清晰，并与内容高度相关。\n* **图表与示意图**：在需要时使用合适的图表和示意图（如示意图、流程图、表格、统计图等），以可视化方式呈现和澄清信息——尤其是叙事时间线和数值型细节（如定量数据），而非仅依赖文字说明。\n  * 若幻灯片包含图表或图形，须确保所有视觉元素均有清晰标注（如坐标轴标明、单位注明、必要时包含图例，并在需要时对数据点进行说明）。\n  * 适当加入**图表或示意图说明文字**，例如：“该图显示专有模型的性能优于开源权重模型。”\n* **可读性**：使用清晰易读的字体，避免画面拥挤；文字大小应便于阅读。\n* **视觉平衡**：合理平衡文字与视觉元素，确保投影展示时易于理解。\n* **版式布局**：保持简洁、专业的版式设计，合理使用字体、颜色和格式。\n* **风格一致性**：整套幻灯片应遵循统一、连贯的视觉风格。\n* **信息负载**：每页幻灯片避免信息过载，以保证可读性。\n\n## 4. 文本质量\n\n* 所有生成的文本必须清晰完整，不得出现缺字、错字或错误用词。\n* 全文在拼写、语法和排版方面须保持准确、规范。\n\n## 5. 技术一致性与准确性要求\n\n* 若幻灯片中使用散点图、折线图或雷达图，须确保**每一个数据点**都与所提供材料中的对应数据**完全一致**。注意，不仅图形走势要一致，数值本身也必须**精确相同**。\n* 必须在幻灯片中呈现材料中的关键定量信息。换言之，演示内容不仅要讨论材料的思想和结论，还需展示具体的定量细节（如统计数据、实验结果等）。\n* 确保所有定量信息的准确性。\n* 幻灯片中可以包含仅用于概念说明的数据；但如使用此类数据，必须在对应页面**明确标注**哪些数据为概念性示例，而非材料中实际报告的数据。\n以下为中文翻译（已统一为中文表述）：\n\n\n## 6. 演示语气与受众\n\n* **语气：**\n  * 语气应当信息充分且保持尊重，避免过于学术化的表达、冗长段落和过度正式的风格，也应避免不必要的啰嗦。\n  * 契合口头演示：内容应有助于现场讲解，强调停顿、对比以及清晰的要点或结论（如“关键点在于……”“因此……”“主要结论是……”等）。\n  * 整套幻灯片应保持语气一致。\n* **受众：**\n  * 演示应面向对该主题具备基础至中等水平认知的受众。\n  * 不宜使用过多专业术语；如确需使用，应以通俗语言对关键术语进行清晰解释。\n\n\n---\n\n# 输出要求\n\n* 一套满足以上所有约束条件的**完整的幻灯片**。",
+    "source_note": "material.md",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "11–15 页",
+      "pages_actual": 14,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 13319,
+      "prompt_tokens": 27611,
+      "total_tokens": 40930,
+      "prompt_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12689
+      }
+    },
+    "elapsed": 220,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 4,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 4,
+      "by_dim": {
+        "content": 3,
+        "design": 1,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.286,
+      "fitness": 92.0,
+      "grade": "B"
+    },
+    "model_counts": {
+      "page_defects": 4,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 4,
+      "by_dim": {
+        "content": 3,
+        "design": 1,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "11–15 页",
+        "pages_actual": 14,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 6,
+          "dim": "content",
+          "desc": "“童年发展期：前五年决定语言与情感依恋”把源文档的“关键时期”绝对化为“决定”；不改会将原观点夸大成前五年完全决定语言与情感依恋，造成误解并违反忠实源材料的要求。",
+          "evidence": "第6页截图右侧正文第三行；源文档原文为“前五年是大脑发展语言和情感依赖的关键时期”。"
+        },
+        {
+          "page": 10,
+          "dim": "content",
+          "desc": "页底“这些事，彼此并不兼容”缺少明确指代，本页只讲约会与抢座位，未交代被同时推到三十几岁的职业、城市、伴侣和生育等任务；不改会让观众无法判断“这些事”是什么，甚至误读为约会与婚姻彼此不兼容。",
+          "evidence": "第10页截图右下独立结论及本页三个要点；源文档对应内容为“开始一个职业，挑选一个城市，找到一个伴侣，并且生几个孩子。而这些事情中有很多是不兼容的”。"
+        },
+        {
+          "page": 11,
+          "dim": "content",
+          "desc": "页底“孩子不是能要的”模糊并改变了源文档所述生育困境，容易被理解为“孩子不能要或不该要”，而不是“想生却无法生想要的孩子”；不改会误导观众对中年危机核心论据的理解。",
+          "evidence": "第11页截图左下页底第二行；源文档原文为“发现你无法生你想要的孩子，无法给自己的孩子一个弟弟妹妹”。"
+        },
+        {
+          "page": 12,
+          "dim": "design",
+          "desc": "标题中“空白”前只有前引号，没有对应后引号，导致标题引号不配对、引用边界不清；不改则不符合用户要求的文本完整与标点规范。",
+          "evidence": "第12页截图左上标题：第一行写作“Emma: 从“空白”，第二行写作“到“不够填””，共出现两个前引号、一个后引号。"
+        }
+      ],
+      "counts": {
+        "page_defects": 4,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 4,
+        "by_dim": {
+          "content": 3,
+          "design": 1,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "advertise",
+    "query": "You are tasked with creating a slide deck aimed at presenting the product to the media and the public. The goal is to highlight its key features and innovations, while ensuring clarity and visual appeal in the presentation.\n\n---\n\n# **Strict Constraints for the Slides**\n\nBelow are the **hard constraints** you MUST satisfy. Slides violating these constraints are considered **incorrect**.\n\n## 1. Content Requirements\n\nThe slide deck must have **11-15 slides**.\n\nThe slide deck must include the following sections, in the order listed below (the number of slides in each section may be determined as appropriate).\n\n1. **Title Slide**: Include the product name (ThinkBook 16 Gen 7 - 16\" AMD), the tagline \"Power, Performance, & Possibility Redefined\", and a professional image of the laptop. Mention the starting price from $899.00.\n2. **Introduction**: Briefly introduce the ThinkBook 16 Gen 7 as a powerful SMB laptop designed to enhance productivity with its ergonomic design and multitasking capabilities.\n3. **Key Features**: Break down the core selling points of the laptop:\n    * Highlight the performance powered by AMD Ryzen 7000 Series processors.\n    * Mention the expansive 16-inch display with a 16:10 aspect ratio for increased vertical workspace.\n    * Emphasize the superfast DDR5 memory and dual-slot storage for seamless multitasking.\n4. **Performance & Cooling**: Focus on the AMD Ryzen 7 7735HS processor and advanced thermal design that keeps the system running cool and quiet even during demanding tasks like data analysis or video editing.\n5. **Display & Visuals**: Detail the 16-inch display options, highlighting the Low Blue Light certifications to reduce eye strain and the anti-glare technology for comfortable long-term use.\n6. **Collaboration & Audio**: Highlight the features for seamless video conferencing, including the FHD infrared camera with a privacy shutter, noise-canceling audio, and Dolby Atmos speakers.\n7. **Security & Reliability**: Overview the business-grade security features such as the Match-on-Chip fingerprint reader integrated into the power button and the self-healing BIOS. Mention the MIL-STD 810H durability standards.\n8. **Conclusion**: Recap the major benefits—from the ergonomic keyboard with a numeric pad to the versatile connectivity—and why this ThinkBook is the ideal choice for modern business professionals.\n\n\n## 2. Content Constraints\n\n* **Faithfulness to background materials**: Use only the information in the material. You must not fabricate additional experiments or modify or reinterpret the authors' claims.\n* **Accuracy:** All content must be factually accurate, especially quantitative content and facts.\n* **Brevity:** Use short, concise phrases, not long paragraphs. Focus on summarizing key facts and events without excessive detail. Bullet points may be used for clarity. If you use bullet points, each slide should have no more than 6 bullet points.\n* **Sufficient Depth**: Do not summarize the material in an overly superficial or high-level manner. The slides should preserve essential technical details, key arguments, and substantive insights rather than only presenting vague conclusions.\n* **Logical Flow:** The slides should present a clear narrative, starting from early space exploration to recent developments. Ensure there is a clear progression of time and events.\n* **Relevance of Information**: You must not add unrelated content.\n* **Code & Markup Formatting**: Avoid raw LaTeX or Markdown code unless necessary.\n* **Citation & Referencing**: Accurately reference the material's results, diagrams, and examples. \n   * If a slide uses data from the material, you must clearly indicate the source of the data on that slide (e.g., page xx, Figure xx, Table xx).\n   * All references (if any) must be placed in the bottom-left corner of the slide.\n\n## 3. Visual & Design\n\n* **Images:** Use high-quality images from the advertisement to visually showcase the product and its features. Images must be high quality, clearly labeled, and relevant to the content.\n* **Charts and Diagrams:** Use appropriate charts and diagrams where needed to visually present and clarify information, rather than relying only on text (and demos).\n  * If the slide includes charts or figures, ensure that all visual elements are clearly annotated (e.g., axes are labeled, units are specified, legends are included where needed, and data points are explained when necessary).\n  * Include **figures or diagrams descriptions** when appropriate, e.g., “The chart (from page 4 in the material) shows proprietary models outperform open-weight ones.”\n* **Legibility:** Use legible fonts and avoid clutter. Text should be large enough to be easily read.\n* **Visual Balance:** Balance text and visuals so slides are easy to read when projected.\n* **Layout:** Maintain a clean, professional layout with appropriate fonts, colors, and formatting.\n* **Style Consistency**: The entire slide deck should follow a unified and coherent visual style.\n* **Information Load**: Slides should avoid excessive information per page to preserve readability.\n\n## 4. Text Quality\n\n* All generated text should be clear, with no missing or incorrect characters or words.\n* Spelling, grammar, and typography must be accurate and correct throughout the content.\n\n## 5. Technical Fidelity Requirements\n\n* **Quantitative Coverage**: Ensure that key data and experimental results (possibly presented in charts or tables in the material) are included in the slide deck. In other words, the presentation should not only discuss the ideas of the material but also present specific quantitative details (e.g., statistical data, experimental results, etc.).\n   * The slide deck must include at least 5 slides with quantitative details.\n\n* **Quantitative Detail Correctness**: Ensure quantitative details (task counts, benchmark size, etc.) are correct.\n\n* **Table & Chart Traceability and Annotation**: Ensure that any figures and tables in your slide deck are consistent with the material. Specifically, for every figure and table in the slides:\n  * If it is directly copied from the material, clearly indicate on the slide which figure or table it corresponds to in the material (e.g., Figure 1 in the material, Table 2 in the material).\n  * If it is newly plotted based on data from the material, clearly specify which section of the material the data are taken from (e.g., Section 3.1). In addition, provide a clear explanation of the meaning of each legend item in the figure and each row and column in the table.\n  * For charts, every axis, unit, and label must be explicit\n\n* **Point-Level Accuracy for Plots**: If scatter plots, line charts or radar charts are used in the slide deck, ensure that every data point exactly matches the corresponding data point in the original figure from the material. Note that the values must be **precisely** the same, not just the shape of the graph.\n\n* **Conceptual Illustration**: The slides may include data used only for conceptual illustration. However, if such data are included, you must clearly indicate on the corresponding slide which data are conceptual illustrations rather than experimental data reported in the material.\n\n## 5. Presentation Tone and Audience\n\n* **Tone:** The tone should be informative, clear, neutral, and appropriate for a media audience. Avoid casual or informal conversational language. Also avoid academic phrasing, persuasive or promotional wording, and any expression of personal opinion or judgment. Maintain a consistent tone throughout the slide deck.\n* **Audience:** The intended audience is identical to that of the advertisement (media, journalists, and the general public). The slides must not assume professional financial, accounting, or investment expertise, and must avoid too many technical jargon.\n\n\n---\n\n# **Output Expected**\n\nA **complete slide deck** satisfying all constraints above.",
+    "source_note": "source.md",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "11–15 页",
+      "pages_actual": 14,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 18462,
+      "prompt_tokens": 28015,
+      "total_tokens": 46477,
+      "prompt_tokens_details": {
+        "cached_tokens": 3328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 17358
+      }
+    },
+    "elapsed": 387,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 8,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "page_mismatch": 0,
+      "total": 8,
+      "by_dim": {
+        "content": 6,
+        "design": 2,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 0.571,
+      "fitness": 84.0,
+      "grade": "C"
+    },
+    "model_counts": {
+      "page_defects": 8,
+      "deck_defects": 0,
+      "deck_count": 0,
+      "total": 8,
+      "by_dim": {
+        "content": 6,
+        "design": 2,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "11–15 页",
+        "pages_actual": 14,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 3,
+          "dim": "content",
+          "desc": "关键特性将 Query 要求的“dual-slot storage”写成了“dual-slot memory design”，未交代双槽存储；观众会把存储卖点误读为内存规格，与硬性内容要求不符",
+          "evidence": "第3页右侧 Multitasking 卡片写着“DDR5 memory and dual-slot memory design”；用户 Query 的 Key Features 明确要求“superfast DDR5 memory and dual-slot storage”；源文档 Page 9 的“2 x DIMM”仅属于 Memory 行，不能替代存储说明"
+        },
+        {
+          "page": 6,
+          "dim": "content",
+          "desc": "Display & Visuals 页只描述了单一的 16 英寸、16:10 面板及防眩光、低蓝光特性，没有给出任何显示选配或配置差异；观众看不出 Query 要求详述的“16-inch display options”",
+          "evidence": "第6页左侧四条标注分别为尺寸比例、垂直空间、Anti-glare panel 和 Low Blue Light certification；用户 Query 第5节明确要求“Detail the 16-inch display options”"
+        },
+        {
+          "page": 6,
+          "dim": "content",
+          "desc": "来源标注不准确：脚注把“16-inch, 16:10”共同归于 material p.1，但 Page 1 并没有 16:10；同时引用了所给材料中不存在的“product brief, display section”，导致相关显示参数无法按标注追溯，违反准确引用要求",
+          "evidence": "第6页左下脚注“Source: material p. 1 (16-inch, 16:10); product brief, display section”；源文档 Page 1 只有“Huge 16\" SMB laptop”，未出现 16:10，所给 Page 1–10 中也没有该 display section"
+        },
+        {
+          "page": 8,
+          "dim": "content",
+          "desc": "标题“Nine Ports, No Adapters Needed”作出所有使用场景都无需转接器的绝对化结论，材料仅列出接口及连接能力，并未支持这一保证；可能误导外设兼容性判断，也不符合中性、非促销措辞要求",
+          "evidence": "第8页标题；源文档 Page 5 仅称宽 array of ports 可连接 peripherals，Page 8 仅列出 Ports & Slots，均未声称任何情况下无需转接器"
+        },
+        {
+          "page": 8,
+          "dim": "design",
+          "desc": "第3项端口名称错拼为“Erhernet (RJ45)”，应为“Ethernet (RJ45)”；不改会读错端口名称，违反文字准确性要求",
+          "evidence": "第8页左侧编号3列表项；源文档 Page 8 对应原文为“Ethernet (RJ45)”"
+        },
+        {
+          "page": 8,
+          "dim": "design",
+          "desc": "第9项接口名称错写为“Headphon / mic combo”，漏掉单词末尾的 e；不改会读错接口名称，违反文字准确性要求",
+          "evidence": "第8页右侧编号9列表项；源文档 Page 8 对应原文为“Headphone / mic combo”"
+        },
+        {
+          "page": 10,
+          "dim": "content",
+          "desc": "扬声器被写为“speakers with Dolby Audio™”，没有呈现 Query 明确要求的 Dolby Atmos speakers；读者无法确认 Atmos 支持，关键音频卖点与硬性内容要求不符",
+          "evidence": "第10页左侧第2个要点；用户 Query 的 Collaboration & Audio 明确要求“Dolby Atmos speakers”，成稿此处仅写 Dolby Audio™"
+        },
+        {
+          "page": 11,
+          "dim": "content",
+          "desc": "指纹安全卡片仅写“Fingerprint Reader”，省略了 Match-on-Chip 技术及其集成在电源按钮中的实现方式；观众看不出 Query 要求的具体业务级安全设计",
+          "evidence": "第11页左下第一张卡片；源文档 Page 3 明确写有“match-on-chip fingerprint reader integrated with the power button”，用户 Query 的 Security & Reliability 也要求该细节"
+        }
+      ],
+      "counts": {
+        "page_defects": 8,
+        "deck_defects": 0,
+        "deck_count": 0,
+        "total": 8,
+        "by_dim": {
+          "content": 6,
+          "design": 2,
+          "coherence": 0
+        }
+      },
+      "uncertain": []
+    },
+    "result_raw": null
+  },
+  {
+    "case": "economic",
+    "query": "You are an AI assistant tasked with generating a **complete slide deck** based strictly on the provided material. The slides should clearly explain the financial results to media, the general public, and non-specialist audiences. You must use **only the information explicitly contained in the material**.\n\nThe slides should help the audience:\n\n* Quickly understand **overall performance**\n* Grasp **key financial numbers and growth drivers**\n* Correctly interpret **GAAP vs non-GAAP figures**\n* Understand **business segment performance**\n* Avoid misinterpretation or over-analysis\n\n---\n\n# Strict Constraints\n\nBelow are the **hard constraints** you MUST satisfy. Slides violating these constraints are considered **incorrect**.\n\n## 1. Content Structure\n\nThe slide deck must contain **15–20 slides**.\n\nThe slide deck must include the following sections, in the order listed below (the number of slides in each section may be determined as appropriate).\n1. Title & Overview\n\n    * **Title Slide**: Must include the company name (Tesla, Inc.), fiscal period (Q4 & Full Year 2017), and a sub-header summarizing the main sentiment (e.g., “A Transformative Year: Model 3 Ramp & Energy Growth”).\n    * **Executive Summary**: A high-level bulleted list of the top-line figures: Cash Balance ($3.4B), Revenue Growth, Record Deliveries (Model S/X), and the strategic importance of 2017.\n\n2. Leadership Context & Strategy\n\n    * **Management Commentary**: Summarize the narrative from Elon Musk and Deepak Ahuja regarding the \"step change\" in the transition to sustainability and the lessons learned from the Model 3 ramp.\n    * **The 2018 Outlook**: Highlight the specific goal for 2018 to be a \"transformative year\" with a focus on operational scaling and turning operating income sustainably positive.\n\n3. Financial Deep Dive\n\n    * **Income Statement Highlights**: A detailed comparison of Automotive Revenue, Total Revenue, and Net Loss compared to Q3 2017 and Q4 2016.\n      * *Requirement*: You must visually distinguish between GAAP and Non-GAAP figures.\n    * **Gross Margin Dynamics**: A dedicated slide explaining the **Automotive Gross Margin (GAAP vs. Non-GAAP)**.\n      * *Requirement*: Explicitly explain *why* Non-GAAP margin declined to 13.8% (citing the Model 3 ramp and allocation of full operating costs). Explain the impact of ZEV credits and Stock-Based Compensation (SBC) as detailed in the reconciliation tables.\n    * **Cash Flow & Liquidity**: Detail the cash balance ($3.4B), operating cash flows (including the collateralized lease borrowing adjustment), and capital expenditures (focus on Model 3 and Gigafactory 1).\n\n4. Segment Performance: Automotive\n\n    * **Model 3 Production Ramp**:\n      * Current status of production bottlenecks (e.g., battery module line).\n      * Explicit production targets: 2,500/week by end of Q1 and 5,000/week by end of Q2.\n      * Mention the acquisition of advanced automation companies.\n    * **Model S and Model X**:\n      * Show delivery numbers (Q4 record) and demand trends (net orders).\n      * Address the \"cannibalization\" concern (clarify that Model 3 display increased S/X interest).\n    * **Future Product Unveils**:\n      * Highlight the Tesla Semi (performance specs: 500-mile range, economics) and the next-generation Roadster (0-60 mph in 1.9s).\n\n5. Segment Performance: Energy & Service\n\n    * **Energy Generation & Storage**:\n      * Show Revenue and deployment highlights (South Australia battery project).\n      * Mention the \"triple sales\" aim for energy storage in 2018.\n      * Discuss Solar Roof production at Gigafactory 2.\n    * **Service & Supercharging**:\n      * Highlight the expansion of Mobile Service (productivity gains, customer satisfaction).\n      * Detail Supercharger network growth (new stations, cafe/lounge concepts) and the roadmap for 2018.\n\n6. Closing & Disclaimers\n\n    * **Forward-Looking Statements & Risks**: A summary slide noting risks related to production ramps, supplier constraints, and market acceptance. Use the language found in the \"Outlook\" and \"Forward-Looking Statements\" sections.\n    * **Contact & Webcast Info**: List the investor relations contact (Martin Viecha) and the webcast URL.\n## 2. Content Constraints\n\n* **Faithfulness to background materials**: Use only the information in the material. You must not fabricate additional experiments or modify or reinterpret the authors' claims.\n  * Specially, forward-looking statements:\n    * Must be summarized neutrally\n    * Must not be expanded or reinterpreted\n  * Risk factors:\n    * May be summarized as “The company notes standard forward-looking risks”\n    * Do not list or elaborate unless the material itself emphasizes them\n* **Accuracy:** All content must be factually accurate, especially quantitative content and facts.\n* **Brevity:** Use short, concise phrases, not long paragraphs. Focus on summarizing key facts and events without excessive detail. Bullet points may be used for clarity. If you use bullet points, each slide should have no more than 6 bullet points.\n* **Sufficient Depth**: Do not summarize the material in an overly superficial or high-level manner. The slides should preserve essential technical details, key arguments, and substantive insights rather than only presenting vague conclusions.\n* **Logical Flow:** The slides should present a clear narrative, starting from early space exploration to recent developments. Ensure there is a clear progression of time and events.\n* **Relevance of Information**: You must not add unrelated content.\n* **Code & Markup Formatting**: Avoid raw LaTeX or Markdown code unless necessary.\n* **Citation & Referencing**: Accurately reference the material's results, diagrams, and examples. \n   * If a slide uses data from the material, you must clearly indicate the source of the data on that slide (e.g., page xx, Figure xx, Table xx).\n   * All references (if any) must be placed in the bottom-left corner of the slide.\n\n## 3. Visual & Design\n\n* **Images:** Include relevant images. Images must be high quality, clearly labeled, and relevant to the content.\n* **Charts and Diagrams:** Use appropriate charts and diagrams where needed to visually present and clarify information, rather than relying only on text (and demos).\n  * If the slide includes charts or figures, ensure that all visual elements are clearly annotated (e.g., axes are labeled, units are specified, legends are included where needed, and data points are explained when necessary).\n  * Include **figures or diagrams descriptions** when appropriate, e.g., “The chart (from page 4 in the material) shows proprietary models outperform open-weight ones.”\n* **Legibility:** Use legible fonts and avoid clutter. Text should be large enough to be easily read.\n* **Visual Balance:** Balance text and visuals so slides are easy to read when projected.\n* **Layout:** Maintain a clean, professional layout with appropriate fonts, colors, and formatting.\n* **Style Consistency**: The entire slide deck should follow a unified and coherent visual style.\n* **Information Load**: Slides should avoid excessive information per page to preserve readability.\n\n## 4. Text Quality\n\n* All generated text should be clear, with no missing or incorrect characters or words.\n* Spelling, grammar, and typography must be accurate and correct throughout the content.\n\n## 5. Technical Fidelity Requirements\n\n* **Quantitative Coverage**: Ensure that key quantitative data (possibly presented in tables or charts in the material) are included in the slide deck. In other words, the presentation should not only discuss the ideas of the material but also present specific quantitative details (e.g., statistical data).\n  * The slide deck must include at least 5 slides with quantitative details.\n\n* **Numerical Exactness Rules**: All numbers must:\n  * Match the material **exactly**\n  * Preserve units (billions, millions, etc.)\n  * Preserve GAAP / non-GAAP labels\n  * Growth rates must not be recomputed unless explicitly stated\n\n* **Table & Chart Traceability and Annotation**: Ensure that any tables and charts in your slide deck are consistent with the material. Specifically, for every table and chart in the slides:\n  * If it is directly copied from the material, clearly indicate on the slide which figure or table it corresponds to in the material (e.g., page X in the material).\n  * If it is newly plotted based on data from the material, clearly specify which section of the material the data are taken from (e.g., page X). In addition, provide a clear explanation of the meaning of each legend item in the figure and each row and column in the table.\n  * For charts, every axis, unit, and label must be explicit\n\n* **Point-Level Accuracy for Plots**: If scatter plots, line charts or radar charts are used in the slide deck, ensure that every data point exactly matches the corresponding data point in the original figure from the material. Note that the values must be **precisely** the same, not just the shape of the graph.\n\n* **Conceptual Illustration**: The slides may include data used only for conceptual illustration. However, if such data are included, you must clearly indicate on the corresponding slide which data are conceptual illustrations rather than factual data reported in the material.\n\n\n## 5. Presentation Tone and Audience\n\n* **Tone:** The tone should be informative, clear, neutral, and appropriate for a media audience. Avoid casual or informal conversational language. Also avoid academic phrasing, persuasive or promotional wording, and any expression of personal opinion or judgment. Maintain a consistent tone throughout the slide deck.\n* **Audience:** The intended audience is identical to that of the earnings material (media, journalists, and the general public). The slides must not assume professional financial, accounting, or investment expertise, and must avoid too many technical jargon.",
+    "source_note": "material.pdf",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": "15–20 页",
+      "pages_actual": 16,
+      "pages_ok": true,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 22118,
+      "prompt_tokens": 39483,
+      "total_tokens": 61601,
+      "prompt_tokens_details": {
+        "cached_tokens": 3328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 20443
+      }
+    },
+    "elapsed": 541,
+    "no_verdict": null,
+    "score": {
+      "page_defects": 9,
+      "deck_defects": 1,
+      "deck_count": 16,
+      "page_mismatch": 0,
+      "total": 25,
+      "by_dim": {
+        "content": 7,
+        "design": 18,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 1.562,
+      "fitness": 50.0,
+      "grade": "D"
+    },
+    "model_counts": {
+      "page_defects": 9,
+      "deck_defects": 1,
+      "deck_count": 16,
+      "total": 25,
+      "by_dim": {
+        "content": 7,
+        "design": 18,
+        "coherence": 0
+      }
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": "15–20 页",
+        "pages_actual": 16,
+        "pages_ok": true,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 5,
+          "dim": "content",
+          "desc": "损益表及每股净亏损均未注明 GAAP，也没有 non-GAAP 对照或口径图例，未满足 Income Statement Highlights 中“visually distinguish between GAAP and Non-GAAP figures”的要求；不改会使非专业读者误认净亏损口径或进行不可比比较。",
+          "evidence": "第5页整张“$ MILLIONS”表及底部“Net loss per share”行；源文档第7页为 GAAP 报表，第10页另列 non-GAAP net loss attributable to common stockholders，Q4 2017、Q3 2017、Q4 2016分别为 $(513,052)、$(488,498)、$(106,546)（千美元）。"
+        },
+        {
+          "page": 5,
+          "dim": "content",
+          "desc": "Total revenue 行的 YOY“+44%”是根据报表数值重新计算的增长率，材料未明确披露该增长率，违反“Growth rates must not be recomputed unless explicitly stated”；不改会把自行计算值呈现为材料原始披露口径。",
+          "evidence": "第5页 Total revenue 行最右列“+44%”；源文档第7页仅列 Total revenues 为3,288,249和2,284,631（千美元），未列出44%的同比增长率；用户 Query 的 Numerical Exactness Rules。"
+        },
+        {
+          "page": 5,
+          "dim": "content",
+          "desc": "Gross profit 行的 YOY“+1%”同样是材料未明确披露的自行重算增长率，违反增长率不得重算的硬性规则；不改会造成数据溯源口径与要求不符。",
+          "evidence": "第5页 Gross profit 行最右列“+1%”；源文档第7页仅列 Gross profit 为438,786和435,278（千美元），未披露1%的增长率；用户 Query 的 Numerical Exactness Rules。"
+        },
+        {
+          "page": 5,
+          "dim": "design",
+          "desc": "YOY 列两处“n.m.”均未定义，表格也没有相应脚注；不改会使媒体及非专业受众看不出其表示“not meaningful”，无法理解这两行为何不列同比增长率。",
+          "evidence": "第5页 Net loss 和 Net loss attributable to common stockholders 两行的 YOY 列均为“n.m.”，全页无释义；用户 Query 要求面向非专业受众并清楚解释表格行列。"
+        },
+        {
+          "page": 7,
+          "dim": "content",
+          "desc": "左下现金流图将 Q3 2017 的负经营现金流“$(301)M”绘成与 Q4 正值柱一样位于基线上方的正高度柱，没有表达负值方向；不改会在视觉上把负现金流误读为正贡献。",
+          "evidence": "第7页左下 Q3 2017/Q4 2017 对比柱图；源文档第9页 Q3 2017 Net cash used in operating activities 为 $(300,562)（千美元），Q4 2017为正值509,891（千美元）。"
+        },
+        {
+          "page": 7,
+          "dim": "design",
+          "desc": "左下现金流柱图没有纵轴、刻度或明确零线，无法核验柱高所代表的量级及正负方向，不满足图表每个轴和标签均须明确标注的要求；仅补数据标签仍不能使该图按比例得到正确解读。",
+          "evidence": "第7页左下柱图仅见期间和数值标签，底部有一条水平线但无纵轴、刻度及零值说明；用户 Query 的“For charts, every axis, unit, and label must be explicit”。"
+        },
+        {
+          "page": 8,
+          "dim": "content",
+          "desc": "“Constraint concentrated in the battery module line”把电池模块线表述为约束集中所在，强于材料中“places like”所表达的示例性约束位置；不改会使读者误以为瓶颈唯一或主要集中在该产线。",
+          "evidence": "第8页左下正文首句；源文档第1页原文为“add capacity in places like the battery module line where we have experienced constraints”，并未称约束集中于该处。"
+        },
+        {
+          "page": 13,
+          "dim": "content",
+          "desc": "Service & Supercharging 部分只回顾2017年建设成绩，未给出 Query 明确要求的2018年充电路线图；整稿仅在城市建设资本开支中提到 Superchargers，未概括材料所述2018年充电基础设施继续发展及开始按次付费创收，导致该必备要点不完整。",
+          "evidence": "第13页01–05项均为2017年或Q4事实，第14页仅在 Capital Expenditures 中列到 Superchargers；源文档第2页称“2018 will be another big year for Tesla charging infrastructure”，第5页称“Superchargers will start generating revenue in 2018 with pay per use charging primarily by Model 3 customers”；用户 Query 的 Service & Supercharging 要求。"
+        },
+        {
+          "page": 14,
+          "dim": "content",
+          "desc": "Model 3 的25%毛利率目标被写成“once at 5,000 per week”，漏掉“after our production stabilizes”这一前提；不改会把“稳定在每周5,000辆后”误读为“一达到每周5,000辆即可实现”，扩大了前瞻表述。",
+          "evidence": "第14页 Automotive 卡片末句；源文档第5页原文为“focused on achieving our target of 25% gross margin for Model 3 after our production stabilizes at 5,000 cars per week”。"
+        },
+        {
+          "page": null,
+          "dim": "design",
+          "desc": "全稿未包含任何与 Tesla、车型、工厂或能源项目相关的内容图像，只有文字、表格、柱图、流程框及装饰线，违反“Images: Include relevant images”的明确要求；不改则交付始终缺少用户要求的图像内容，Semi、Roadster等主题也无法通过相应产品图像展示。",
+          "evidence": "第1–16页逐页截图均未见相关内容图像；用户 Query 的 Visual & Design 部分将 Images 与 Charts and Diagrams 分别提出要求。",
+          "pages_affected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "counts": {
+        "page_defects": 9,
+        "deck_defects": 1,
+        "deck_count": 16,
+        "total": 25,
+        "by_dim": {
+          "content": 7,
+          "design": 18,
+          "coherence": 0
+        }
+      },
+      "uncertain": [
+        "第10页右侧卡片的 Roadster 小标题采用高装饰性字体，截图中字母序列不够清晰，无法可靠确认是否有多余字符，因此未计作错字。"
+      ]
+    },
+    "result_raw": null
+  },
+  {
+    "case": "education",
+    "query": "你是一位专家讲师。你的任务是制作一套完整的**课堂授课幻灯片**，面向**本科水平**的教学。幻灯片必须忠实地呈现并解释所提供的大学级教科书章节内容。\n\n---\n\n## 1. 结构要求\n\n幻灯片组必须包含 **21-35 张幻灯片**。\n\n幻灯片组必须包含以下**有序章节**，并满足各部分的特定覆盖要求。各部分的幻灯片数量可根据需要自行决定。\n\n对于幻灯片中提出的任何主张或结论，仅陈述结果是不够的；还必须对底层的原理或原因给出适当的解释。\n\n1. **标题页 (Title Slide)**\n* **课程/书名：**\"数据结构 (C++语言版) 第3版\"\n* **章节重点：**第3章：列表 (List)\n* **背景：**线性表的动态存储实现，从静态的“循秩访问”转向动态的“循位置访问”。\n\n2. **议程/大纲 (Agenda / Outline)**\n* **章节主题：**列表ADT、双向链表实现、常用算法与排序器。\n* **核心话题：**从向量到列表的思维转变、哨兵节点 (Sentinel Node) 的作用、动态操作 ($O(1)$) 与静态操作 ($O(n)$) 的权衡、无序与有序列表的查找与去重、列表排序算法（插入、选择、归并）。\n* **目标：**掌握链式存储结构的设计原理，理解其在动态操作上的优势及随机访问上的劣势。\n\n3. **计算模型演变：从向量到列表 (Section 3.1)**\n* **存储策略对比：**\n* **向量 (Vector)：**静态存储，物理地址连续，支持“循秩访问” (Call-by-rank)，静态操作高效 ($O(1)$)，动态操作低效 ($O(n)$)。\n* **列表 (List)：**动态存储，逻辑次序线性但物理地址任意，依赖指针维护索引，支持“循位置访问” (Call-by-position) 或“循链接访问” (Call-by-link)。\n* **权衡 (Trade-off)：**列表牺牲了$O(1)$的随机访问能力，换取了$O(1)$的动态调整（插入/删除）能力。\n\n4. **列表节点与ADT接口 (Section 3.2)**\n* **ListNode模板类：**包含数据对象 `data`、前驱指针 `pred`、后继指针 `succ`。\n* **基本操作：**`insertAsPred` (前插入) 与 `insertAsSucc` (后插入)。\n* **List模板类：**封装了规模 `_size` 以及头尾节点。\n* **接口设计：**`first()`/`last()` 返回位置而非值，强调位置 (Position) 在列表算法中的核心地位。\n\n5. **列表内部结构：哨兵节点 (Section 3.3)**\n* **结构可视化：**双向链表 (Doubly Linked List)。\n* **哨兵 (Sentinel)：**头节点 (header) 与尾节点 (trailer)。\n* **设计意图：**\n* 对外不可见，初始时互指构成空表。\n* **优势：**消除首、末节点操作的边界情况（如在空表插入、删除唯一节点），简化算法实现，避免空指针错误。\n\n6. **基本操作实现与复杂度 (Section 3.3)**\n* **循秩访问的代价：**重载 `[]` 操作符，需从头（或尾）扫描，复杂度为 $O(n)$，说明列表不适合频繁的随机访问。\n* **查找 (Find)：**无序列表只能顺序查找，复杂度 $O(n)$。\n* **插入 (Insert) 与删除 (Remove)：**\n* **过程：**仅需调整局部节点的 `pred` 和 `succ` 指针，无需移动数据。\n* **效率：**时间复杂度严格为 $O(1)$（假设位置已知）。\n\n7. **唯一化算法：无序与有序 (Section 3.3 & 3.4)**\n* **无序去重 (Deduplicate)：**\n* **方法：**自前向后遍历，对每个节点在当前前驱中查找雷同者并删除。\n* **复杂度：**$O(n^2)$（因查找需 $O(n)$）。\n* **有序去重 (Uniquify)：**\n* **方法：**仅需比较逻辑上相邻的节点 (p 与 p->succ)。\n* **复杂度：**$O(n)$，体现了有序性的算法优势。\n\n8. **列表排序器：插入排序 (Section 3.5.2)**\n* **构思：**将序列划分为“有序前缀”和“无序后缀”。反复将后缀首元素转移并插入前缀的适当位置。\n* **不变性：**前缀 $S[0, r)$ 始终有序。\n* **稳定性：**算法是稳定的 (Stable)。\n* **复杂度：**最好 $O(n)$（已有序），最坏及平均 $O(n^2)$。\n\n9. **列表排序器：选择排序 (Section 3.5.3)**\n* **构思：**将序列划分为“无序前缀”和“有序后缀”。反复从前缀中选出最大者 (selectMax)，移至后缀首部。\n* **复杂度陷阱：**无论输入如何，`selectMax` 总是遍历无序部分，导致整体复杂度恒为 $\\Theta(n^2)$。\n* **对比：**虽然移动操作少，但比较次数多，效率通常低于插入排序。\n\n10. **列表排序器：归并排序 (Section 3.5.4)**\n* **分治策略 (Divide and Conquer)：**二分列表（需 $O(n)$ 寻找中点），递归排序，最后二路归并。\n* **优势：**尽管寻找中点慢，但归并操作 $O(n)$ 与向量相同，整体复杂度仍保持 $O(n \\log n)$。\n* **实现细节：**利用列表结构的灵活性，节点转移仅涉及指针修改，无需额外数据空间（除了递归栈）。\n\n---\n\n\n## 2.内容实质与准确性约束\n\n**关于必须包含哪些信息以及信息质量的严格规定。**\n\n1. **覆盖范围约束 (硬性要求)**\n你必须涵盖PDF中定义的所有主要概念，具体包括：\n* **定义：**文本中每一个加粗或核心术语（例如 **Call-by-rank**（循秩访问）、**Call-by-position**（循位置访问）、**Sentinel Node**（哨兵节点）、**Pred/Succ**（前驱/后继）、**Stable Algorithm**（稳定算法））都必须在幻灯片上进行定义或解释。\n* **算法机制：**必须准确描述双向链表中插入和删除节点时的指针操作顺序（例如：先创建新节点并链接相邻节点，再更新相邻节点的指针指向新节点）。\n* **总结：**对比向量和列表在不同操作下的性能差异（静态操作 $O(1)$ vs $O(n)$，动态操作 $O(n)$ vs $O(1)$）。\n\n2. **图表与视觉辅助**\n这些图像需要单独占据一页ppt，且必须保证内容正确性：\n* 图3.1 列表对象的内部组成及逻辑结构\n* 图3.3 ListNode::insertAsPred 算法过程 a-d\n* 图3.4 List::remove 算法过程 a-d\n* 图3.5 序列的插入排序原理\n* 图3.6 序列的选择排序原理\n\n3. **内容准确性**\n* **查找算法限制：**在讲解有序列表查找 (Section 3.4.2) 时，必须指出由于列表不支持随机访问，**无法**使用二分查找 (Binary Search)，只能沿用顺序查找，因此复杂度仍为 $O(n)$。\n* **选择排序特性：**必须强调选择排序 (Section 3.5.3) 的复杂度是固定的 $\\Theta(n^2)$，即便是最好情况（已有序）也不例外，这一点与插入排序不同。\n* **边界处理：**在展示算法代码逻辑时，需说明哨兵节点如何使得 `insert` 和 `remove` 操作无需对空表或首末节点做特殊判断。\n\n4. **定量内容的忠实度**\n幻灯片组必须包含至少 4 张包含源自文本的特定定量计算示例或表格的幻灯片：\n\n* **循秩访问代码：**必须展示代码 3.4 (重载下标操作符)，并解释为何其循环次数为 $r$，导致复杂度为 $O(r)$ 即 $O(n)$。\n* **插入排序实例：**必须完整重现 **表 3.3 (插入排序算法实例)**，展示 7 步迭代中前缀有序子序列和后缀无序子序列的变化，以及下划线标示的比较元素。\n* **选择排序实例：**必须完整重现 **表 3.4 (选择排序算法实例)**，展示无序前缀和有序后缀的变化，特别是由大到小选取元素的过程。\n* **唯一化复杂度对比：**必须对比无序列表去重 `deduplicate` ($O(n^2)$) 与有序列表去重 `uniquify` ($O(n)$) 的效率差异，并解释原因（后者仅需局部比较）。\n---\n## 3. 内容约束\n\n* **覆盖范围：** 你必须涵盖所有主要概念，特别是：\n    * **定义：** 文中引入的每个关键概念必须至少出现在一张幻灯片上。\n    * **正式模型：** 必须明确解释数学定义、规则、不变性或代数性质。\n    * **示例：** 必须包含并逐步解释文中重要的计算实例。\n    * **总结：** 每个主要章节或小节必须以简洁的总结幻灯片结束。\n    * 对于教科书中包含的每个关键图表、表格或视觉示例，你必须提供对应的幻灯片来描述或重建该图表。\n    * *注：你不得仅因为材料具有技术性或细节性而将其**省略**。*\n* **忠实于原始材料：** 仅使用材料中的信息。不要引入文中未出现的术语、外部示例或额外定理。不得伪造事实内容，也不得修改或重新阐释作者的主张。\n* **准确性：** 所有内容必须事实准确，特别是定量内容和事实。\n* **简洁性：** 使用简短、精炼的短语，不要使用长篇段落。重点总结关键事实和事件，避免过分详细。为求清晰可使用列举项。如果使用列举项，每张幻灯片不得超过 6 个要点。\n* **足够的深度：** 不要以过于肤浅或高层级的方式总结材料。幻灯片应保留必要的细节、关键论据和实质性见解，而不仅仅是呈现模糊的结论。\n* **逻辑流：** 幻灯片应呈现清晰的叙述逻辑，从早期的空间探索到近期的发展。确保时间线和事件演进过程清晰。\n* **信息相关性：** 不得添加无关内容。\n* **代码与标记格式：** 除非必要，否则避免使用原始 LaTeX 或 Markdown 代码。\n* **引用与参考：**\n    * **每张幻灯片**必须明确指出其内容源自教科书的哪些章节和小节。\n    * 归属引用必须指代**尽可能细粒度的小节层级**（例如，“Section 2.3.2–2.3.5”）。\n    * 未明确标注章节/小节归属的幻灯片将被视为**错误**。\n    * 准确引用教科书的图表和示例。如果幻灯片使用了教科书中的数据，必须在该幻灯片上清晰标明数据来源（例如：第 xx 页，图 xx，表 xx）。\n    * 所有参考文献（如有）必须置于幻灯片的左下角。\n\n## 4. 视觉与设计\n\n* **图表与示意图：** 在需要直观呈现和澄清信息的地方使用适当的图表，而不仅仅依赖文字（和演示）。\n    * 如果幻灯片包含图表，确保所有视觉元素都有清晰的标注（例如：坐标轴标签、指定单位、必要的图例，以及必要时对数据点的解释）。\n    * 在适当时候加入**图表描述**，例如：“该图表（源自论文第 4 页）显示私有模型的表现优于权重开放模型。”\n* **图片：** 必要时包含相关图片。图片必须高质量、标签清晰且与内容相关。\n* **易读性：** 使用易读的字体，避免画面杂乱。文字大小应确保易于阅读。\n* **视觉平衡：** 平衡文字与视觉元素，确保幻灯片在投影时易于阅读。\n* **版式：** 保持干净、专业的版式，使用合适的字体、颜色和格式。\n* **风格一致性：** 整个幻灯片组应遵循统一且连贯的视觉风格。\n* **信息负载：** 每页幻灯片应避免过多的信息，以保持可读性。\n\n## 5. 文本质量\n\n* 所有生成的文本应清晰，无缺失或错误字符/词汇。\n* 拼写、语法和排版在整个内容中必须准确无误。\n\n## 6. 技术忠实度要求\n\n幻灯片组必须包含至少 7 张具有定量内容的幻灯片，如数学公式、计算示例、推导实例或实验结果。整个幻灯片组不得仅依赖高层级的自然语言解释。\n\n* 实验数据和常数必须与教科书中呈现的完全一致。\n* 公式必须与教科书中的一致、在数学上等价，或可从教科书公式中推导得出。\n* 所有计算和推理必须遵循教科书描述的规则和方法，且逻辑正确。\n* 确保幻灯片组中的任何图表与教科书保持一致。具体而言，对于幻灯片中的每个图表：\n    * 如果是直接复制自教科书，请在幻灯片上明确标明对应的图表编号（例如：教科书中的图 1，教科书中的表 2）。\n    * 如果是根据教科书数据重新绘制，请明确说明数据取自教科书的哪个部分（例如：Section 3.1）。此外，需清楚解释图中每个图例项以及表中每行每列的含义。\n* 数学图形（如函数图像）在逻辑上必须与教科书对应内容等价，而不仅仅是形状相似。\n* 如果幻灯片中使用了统计图表（如散点图、折线图或雷达图），确保每个数据点与教科书原图中的数据点完全匹配。请注意，数值必须**精确**一致，而不仅仅是整体趋势吻合。\n* 幻灯片可包含用于概念说明的数据或实验数据。但是，你必须在相应的幻灯片上明确指出哪些数据是概念说明，哪些是教科书报告的实验数据。\n\n## 7. 演示语气与受众\n\n* **语气：**\n    * 学术性、清晰且具有教学性。\n    * 保持一致的语气和格式。\n    * 不得使用口语化语言、反问句、表情符号、笑话或故事。\n    * 使用适用于计算机专业课程的精确专业术语。\n* **受众：** 初次接触这些材料的本科生。\n* **目标：** 帮助学生理解核心概念，跟随逻辑推导，解读图表，并将机制与推理联系起来。\n* **前提条件：** 避免假设学生具备标准先修课程之外的背景知识。\n\n你生成的幻灯片组应能直接用于课堂教学。\n\n---\n\n# **预期输出**\n\n一套满足上述所有约束条件的**完整幻灯片组**。",
+    "source_note": "material.pdf",
+    "precheck": {
+      "generated": true,
+      "file_open": true,
+      "pages_expected": 4,
+      "pages_expected_text": "4 页",
+      "pages_actual": 35,
+      "pages_ok": false,
+      "blank_pages": [],
+      "format_ok": true,
+      "export_ok": true
+    },
+    "usage": {
+      "completion_tokens": 29324,
+      "prompt_tokens": 70397,
+      "total_tokens": 99721,
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 24620
+      }
+    },
+    "elapsed": 613,
+    "no_verdict": null,
+    "score_v12": {
+      "pageN": 33,
+      "deckN": 4,
+      "page_mismatch": 1,
+      "penalty": 97.5,
+      "fitness": 2.5,
+      "grade": "D",
+      "fitness_wo_mismatch": 5.5,
+      "grade_wo_mismatch": "D"
+    },
+    "score": {
+      "page_defects": 33,
+      "deck_defects": 4,
+      "deck_count": 27,
+      "page_mismatch": 1,
+      "total": 61,
+      "by_dim": {
+        "content": 19,
+        "design": 41,
+        "coherence": 0
+      },
+      "deck_missing_pages": 0,
+      "density": 1.743,
+      "fitness": 0.0,
+      "grade": "D"
+    },
+    "result": {
+      "precheck": {
+        "generated": true,
+        "file_open": true,
+        "pages_expected": 4,
+        "pages_actual": 35,
+        "pages_ok": false,
+        "blank_pages": [],
+        "format_ok": true,
+        "export_ok": true
+      },
+      "no_verdict": null,
+      "defects": [
+        {
+          "page": 2,
+          "dim": "content",
+          "desc": "议程标题称“本章的两个主题”，下方实际列出一至六共六个主题，标题与内容不一致",
+          "evidence": "第2页截图标题及下方两栏议程；用户Query要求列示列表ADT、链表实现、算法与排序器等多项核心话题",
+          "pages_affected": null
+        },
+        {
+          "page": 5,
+          "dim": "design",
+          "desc": "标题断行、叠字和散乱笔画导致“列表的定义与性能权衡”被渲染成“列表的定义与性／性…权衡”等不可正常阅读的形式",
+          "evidence": "第5页截图顶部两行标题及“§3.1”后方散乱符号；用户Query要求所有文本清晰、无缺失或错误字符",
+          "pages_affected": null
+        },
+        {
+          "page": 7,
+          "dim": "content",
+          "desc": "disordered()的功能被写成“判定列表是否逆序”，与列表ADT中判断是否已按非降序排列的语义不一致",
+          "evidence": "第7页截图disordered()所在行；源文档表3.2为“判断所有节点是否已按非降序排列”，代码3.2注释为“判断列表是否已排序”",
+          "pages_affected": null
+        },
+        {
+          "page": 7,
+          "dim": "design",
+          "desc": "接口名称及页脚存在错字、缺字：insertAsLast被写成insertAslast，deduplicate被写成dedplicate，左下出处文字亦有乱码",
+          "evidence": "第7页截图对应接口行和左下角；源文档表3.2、代码3.2中的名称为insertAsLast和deduplicate",
+          "pages_affected": null
+        },
+        {
+          "page": 7,
+          "dim": "design",
+          "desc": "表格左侧分类标签与接口行错位，find/search与“插入删除”标签混杂，disordered、sort及两个去重接口又不能与“查找两版本”等分组清楚对应",
+          "evidence": "第7页截图表格左侧“规模与端点”“插入删除”“查找两版本”“整体”等标签及其对应行；源文档表3.2按各接口功能和适用对象分别列示",
+          "pages_affected": null
+        },
+        {
+          "page": 8,
+          "dim": "design",
+          "desc": "结构图中header、trailer框内及header下方出现伪文字，正文deduplicate又被写成deduujlicate",
+          "evidence": "第8页截图顶部结构图及“有序与无序各设两版本”一行；源文档代码3.2使用header、trailer和deduplicate",
+          "pages_affected": null
+        },
+        {
+          "page": 11,
+          "dim": "content",
+          "desc": "代码3.4及其解释存在实质性错误：代码被写成whiit、r---、p->-succ和p->-data；推演称r=n-1时需n步后移；另称“位置不携带物理地址信息”",
+          "evidence": "第11页截图代码框、“推演”和“根因”行；源文档代码3.4为while (0 < r--) p = p->succ，循环后移r次，故r=n-1时后移n-1步；Section 3.1.2明确位置可表示为指针或引用，并能借此便捷取得元素物理地址",
+          "pages_affected": null
+        },
+        {
+          "page": 12,
+          "dim": "design",
+          "desc": "代码3.5的成员访问被渲染为“(p = p->pred)::data”，页内两处“复杂度”也出现错字",
+          "evidence": "第12页截图代码框第2行及右下复杂度说明；源文档代码3.5使用(p = p->pred)->data，相关术语为“复杂度”",
+          "pages_affected": null
+        },
+        {
+          "page": 13,
+          "dim": "design",
+          "desc": "插入示意图把原有节点与新节点都标为x，另一节点使用不可辨认符号，未区分前驱、当前节点和新节点，无法与三步指针操作对应",
+          "evidence": "第13页截图中部示意图；源文档代码3.7仅以x表示新建节点，图3.3则区分当前节点及其前驱",
+          "pages_affected": null
+        },
+        {
+          "page": 14,
+          "dim": "design",
+          "desc": "图题被渲染为“ListNode::inser:insertAsPred算法过程”，混入重复的inser和多余冒号",
+          "evidence": "第14页截图主标题；源文档对应名称为ListNode::insertAsPred()算法",
+          "pages_affected": null
+        },
+        {
+          "page": 14,
+          "dim": "content",
+          "desc": "重建的图3.3未正确区分当前节点与其前驱：(a)—(c)的两个原有节点均标成“当前节点”，(d)也成为“当前节点—new—当前节点”",
+          "evidence": "第14页截图四个子图；源文档第73页明确图(a)为“当前节点及其前驱”，随后new被插入前驱与当前节点之间",
+          "pages_affected": null
+        },
+        {
+          "page": 15,
+          "dim": "design",
+          "desc": "代码3.8中的ListNode被写成LestNode",
+          "evidence": "第15页截图代码框第一行；源文档代码3.8为x = new ListNode(e, this, succ)",
+          "pages_affected": null
+        },
+        {
+          "page": 15,
+          "dim": "design",
+          "desc": "上方两幅插入示意图由无标签圆形、方形和箭头构成，未标出当前节点、原后继和新节点x，不能清楚说明insertAsSucc的链接调整",
+          "evidence": "第15页截图顶部左右两图；用户Query要求准确描述后插入的指针操作，并要求视觉元素具有清晰标注",
+          "pages_affected": null
+        },
+        {
+          "page": 16,
+          "dim": "content",
+          "desc": "三种上层构造被写成List(n,n)、List(L)、List(L,r,n)，其中首个构造的节点位置参数p被误写为n",
+          "evidence": "第16页截图右侧“三种上层构造”一行；源文档代码3.10对应为List(ListNodePosi(T) p, int n)、List(List<T> const& L)和List(List<T> const& L, int r, int n)",
+          "pages_affected": null
+        },
+        {
+          "page": 18,
+          "dim": "content",
+          "desc": "图3.4(d)把删除后的两个剩余节点画成互不相接的两段箭头，没有表现前驱与后继已经直接相互链接的最终状态",
+          "evidence": "第18页截图右下(d)子图；源文档代码3.11执行p->pred->succ = p->succ和p->succ->pred = p->pred，图3.4(d)为节点p摘除后的连续列表局部",
+          "pages_affected": null
+        },
+        {
+          "page": 18,
+          "dim": "design",
+          "desc": "图3.4(c)的说明出现“更新规模计数数_size”的重复用词",
+          "evidence": "第18页截图左下(c)子图标题；源文档对应表述为“相应地更新列表规模计数器_size”",
+          "pages_affected": null
+        },
+        {
+          "page": 19,
+          "dim": "design",
+          "desc": "代码3.14的关键调用被渲染为find(p—data, r, p)，成员访问符p->data未正确显示",
+          "evidence": "第19页截图上方代码行；源文档代码3.14为q = find(p->data, r, p)",
+          "pages_affected": null
+        },
+        {
+          "page": 20,
+          "dim": "design",
+          "desc": "代码3.16的比较条件被渲染成类似“p->data i= q->data”的不可辨认形式，未清晰显示不等判断!=",
+          "evidence": "第20页截图中部代码3.16一行；源文档代码3.16为if (p->data != q->data) p = q，否则remove(q)",
+          "pages_affected": null
+        },
+        {
+          "page": 21,
+          "dim": "content",
+          "desc": "用于解释有序列表查找的数列“81、12、21、31、25、2、3、3、26.8…”不是非降序，不能作为search()的有序列表示例",
+          "evidence": "第21页截图中部数列；源文档Section 3.4约定有序列表采用非降次序，代码3.17依赖该次序从右向左查找",
+          "pages_affected": null
+        },
+        {
+          "page": 21,
+          "dim": "design",
+          "desc": "代码3.17被压缩成混入多余符号且return对象不完整的一行，底部“最坏O(n)”又写成“坏坏O(n)”",
+          "evidence": "第21页截图顶部代码行和底部复杂度行；源文档代码3.17最终return p，复杂度说明为最好O(1)、最坏及平均O(n)",
+          "pages_affected": null
+        },
+        {
+          "page": 23,
+          "dim": "design",
+          "desc": "右下“有序列表前置约定”被写成“有激列表前置约定”",
+          "evidence": "第23页截图右下角注释；源文档Section 3.4及本章排序器讨论的术语均为“有序列表”",
+          "pages_affected": null
+        },
+        {
+          "page": 24,
+          "dim": "design",
+          "desc": "右上角不变性注释出现大片乱码，公式也成为“s[r = S[r]”等不完整形式",
+          "evidence": "第24页截图右上小卡片；源文档Section 3.5.2的不变性为“相对于当前节点e = S[r]，前缀S[0, r)总是业已有序”",
+          "pages_affected": null
+        },
+        {
+          "page": 25,
+          "dim": "content",
+          "desc": "重建的图3.5没有保持一次插入前后的同一序列：(a)中的元素符号到(b)后无故改变，且大量格内符号为不可辨认伪字符，无法核对仅移动当前元素e的过程",
+          "evidence": "第25页截图(a)、(b)数组，(a)前段可见c/k/o/B/d等符号，而(b)变为另一组符号并出现额外e；源文档图3.5及正文要求仅从后缀取出e并插入已有序前缀，其余元素不变",
+          "pages_affected": null
+        },
+        {
+          "page": 26,
+          "dim": "content",
+          "desc": "表3.3虽列出主要数值，但方框、下划线和^标记未忠实重现：第0步已将5加方框并给后缀元素加下划线，第2步前缀2和5同时加框，末步1、2、3均被加框",
+          "evidence": "第26页截图表3.3第0、2、7行及图例；源文档表3.3规定方框仅标新近插入元素，下划线仅标查找插入位置时接受比较的元素，第0步前缀和末步后缀还以^标示，截图中这些标记关系不成立",
+          "pages_affected": null
+        },
+        {
+          "page": 27,
+          "dim": "content",
+          "desc": "代码3.19及操作顺序被改错：for语句写成r = n、r--，并先执行p后移和删除再查找插入；正文还把“查找位置并前插”整体标为O(1)",
+          "evidence": "第27页截图代码框及“每步三步”说明；源文档代码3.19为for (int r = 0; r < n; r++)，每轮先insertA(search(p->data, r, p), p->data)，再p = p->succ并remove(p->pred)；search()最好O(1)、最坏O(n)，并非恒为O(1)",
+          "pages_affected": null
+        },
+        {
+          "page": 28,
+          "dim": "design",
+          "desc": "右侧注释及底部关于不变性、定位、终止的卡片均出现大面积伪文字，相关内容不可阅读",
+          "evidence": "第28页截图右侧小卡和底部三张卡片；用户Query要求所有生成文本清晰且无错误字符，并要求明确解释选择排序的不变性和算法机制",
+          "pages_affected": null
+        },
+        {
+          "page": 30,
+          "dim": "content",
+          "desc": "表3.4多行元素被遗漏或重复，未完整重现选择排序实例：第1行前缀缺少3，第2行后缀只剩7，第3行后缀出现两个6，第5行后缀缺少3且出现两个7",
+          "evidence": "第30页截图表3.4；源文档表3.4依次应为：第1行前缀5 2 4 6 3 1、后缀7；第2行后缀6 7；第3行后缀5 6 7；第5行后缀3 4 5 6 7",
+          "pages_affected": null
+        },
+        {
+          "page": 31,
+          "dim": "content",
+          "desc": "代码3.20和排序对比均有错误：selectMax调用缺少参数n，n--被置于while闭括号之后使循环内不更新n；右下又称“插入排序最好可达O(n²)”",
+          "evidence": "第31页截图左上代码框和右下说明；源文档代码3.20为selectMax(head->succ, n)，且tail = tail->pred与n--均在循环内；Section 3.5.2明确插入排序已有序时最好为O(n)，选择排序才固定为Θ(n²)",
+          "pages_affected": null
+        },
+        {
+          "page": 32,
+          "dim": "design",
+          "desc": "左下代码框几乎全部为伪文字；正文还出现p-->data、q-->data及insert(p,L,removeq)等 malformed 代码形式，不能准确呈现代码3.22",
+          "evidence": "第32页截图左下代码框和“循环体”一段；源文档代码3.22使用p->data、q->data，并通过insertB(p, L.remove((q = q->succ)->pred))完成节点转移",
+          "pages_affected": null
+        },
+        {
+          "page": 33,
+          "dim": "content",
+          "desc": "代码3.23和递推式未正确呈现：中点计算被写成m = n -> 1而非n >> 1，mergeSort被拼成mergeSot/mergeSor；递推式左端为T(m)，右端却使用2T(n-/2)，变量和表达式均不一致",
+          "evidence": "第33页截图左下代码框及图下方递推式；源文档代码3.23使用if (n < 2) return、int m = n >> 1和两次mergeSort，递推应对同一问题规模n建立，求中点与归并各O(n)，最终为O(n log n)",
+          "pages_affected": null
+        },
+        {
+          "page": 34,
+          "dim": "content",
+          "desc": "三种排序对比表中可辨认的定量结论多项错误：选择排序最好情况被写为O(n log n)，归并排序“切分方式”被写为O(n log n)，选择与归并的额外空间也均被写为O(n log n)",
+          "evidence": "第34页截图对比表；源文档Section 3.5.3明确选择排序最好、最坏均固定为Θ(n²)，Section 3.5.4明确列表找中点和划分花费O(n)，节点转移只修改指针且除递归栈外无需额外数据空间",
+          "pages_affected": null
+        },
+        {
+          "page": 34,
+          "dim": "design",
+          "desc": "对比表多数单元格为Orngre、Lrnovs、Lrraert等无意义伪文字，切分方式、稳定性、最坏等关键行列无法读取",
+          "evidence": "第34页截图中部六行三列表格；用户Query要求§3.5小结准确比较插入、选择、归并排序，并保证全部文本清晰无误",
+          "pages_affected": null
+        },
+        {
+          "page": 35,
+          "dim": "content",
+          "desc": "全章总结左下第1点把动态操作也写成“O(1)→O(n)”，与本页顶部动态存储的O(1)动态调整及源文档性能对比相反",
+          "evidence": "第35页截图左下“性能权衡”一段及顶部流程；源文档Section 3.1.1指出向量插入、删除需O(n)，Section 3.3.5和3.3.7指出列表在位置已知时插入、删除为O(1)",
+          "pages_affected": null
+        },
+        {
+          "page": null,
+          "dim": "content",
+          "desc": "§3.3.8析构和§3.3.10遍历缺少实质讲解：未说明~List()先clear()删除有效节点再释放两个哨兵的过程及O(n)原因，也未说明traverse()的函数指针与函数对象两种机制",
+          "evidence": "第17页讲解§3.3.7后，第19页直接进入§3.3.9；第7页仅列traverse()接口，第22页仅把clear()、copyNodes()、traverse()列入O(n)一行。源文档第76页代码3.12—3.13和第77页代码3.15分别给出上述析构、清空和遍历机制，用户Query要求不得因技术性细节而省略材料",
+          "pages_affected": [
+            7,
+            17,
+            19,
+            22
+          ]
+        },
+        {
+          "page": null,
+          "dim": "design",
+          "desc": "多页左侧导航栏残留与本章无关或乱码的模板文字，如“行为表型／BEHAVIORAL PHENOTYPES”“应激与多巴胺”“表观遗传机制”“研究设计”，并伴随03、05、06、07、1等无规律编号，未形成一致的课程导航体系",
+          "evidence": "第5、20页为“行为表型”，第21、31页为“应激与多巴胺”，第23页为“表观遗传机制”，第28、29、33页为“研究设计”，第10、11、12、15、18、22、26、30页另有乱码或残缺英文；用户Query要求整套幻灯片风格统一、内容相关且文本准确",
+          "pages_affected": [
+            5,
+            10,
+            11,
+            12,
+            15,
+            18,
+            20,
+            21,
+            22,
+            23,
+            26,
+            28,
+            29,
+            30,
+            31,
+            33
+          ]
+        },
+        {
+          "page": null,
+          "dim": "design",
+          "desc": "部分出处和图示来源文字字号过小且使用接近背景的浅灰色，投影阅读时难以辨认",
+          "evidence": "第6、24、25、29、32页截图底部的出处或“图示来源”文字尤其浅淡，其中第25、29、32页接近不可见；用户Query要求每页明确标注细粒度出处并保证文字易读",
+          "pages_affected": [
+            6,
+            24,
+            25,
+            29,
+            32
+          ]
+        },
+        {
+          "page": null,
+          "dim": "design",
+          "desc": "参考文献位置未统一遵守左下角要求：第2页出处位于右下角，第9页图示来源置于底部居中的横条内",
+          "evidence": "第2页截图右下“出处：第3章§3.1—§3.5导航，第66—84页”和第9页底部居中“图示来源”横条；用户Query明确规定所有参考文献必须置于幻灯片左下角",
+          "pages_affected": [
+            2,
+            9
+          ]
+        }
+      ],
+      "uncertain": []
+    },
+    "result_raw": null,
+    "model_counts": null,
+    "rescored": true
+  }
+]
